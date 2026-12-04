@@ -1,125 +1,125 @@
 {
   "noticias": [
     {
+      "titulo": "Senado transfere votação do projeto de lei que acaba com quarentena exigida nas agências reguladoras",
+      "imagem": "https://s2-g1.glbimg.com/DQUqkjtqFUmxTtUXG66Y_W6DsBA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/w/sB1BL7SUuNBfCSC6ksPg/globo-canal-4-20261203-2000-frame-129363.jpeg"
+    },
+    {
+      "titulo": "Homem é preso suspeito de estelionato após penhorar R$ 100 mil em joias em Porto Velho",
+      "imagem": "https://s2-g1.glbimg.com/smwx4Xjo-6EppNli2yKCdyuIyPQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/Z/L/oYXHR2QBGd2H75n6CD3Q/whatsapp-image-2022-09-28-at-11.41.25.jpeg"
+    },
+    {
+      "titulo": "Jensen Huang admite pela primeira vez que computadores feitos com chips da Nvidia estão sendo contrabandeados",
+      "imagem": "https://s2-g1.glbimg.com/OTaeZiWRhaODk240Vo-QLPHmf00=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/A/r8I4B3QCm5Vau2XUMWew/globo-canal-4-20261203-2000-frame-119702.jpeg"
+    },
+    {
+      "titulo": "Oito gigantes da tecnologia recomendam que organizações adotem a criptografia pós-quântica; saiba o que é",
+      "imagem": "https://s2-g1.glbimg.com/v6nK3p9Z-Ex8lhCMkwkFNnHIVt0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/M/14rbz0R8mrCphylpvE0g/globo-canal-4-20261203-2000-frame-117152.jpeg"
+    },
+    {
+      "titulo": "Câmara dos Deputados aprova projeto de lei que regulamenta mercados digitais",
+      "imagem": "https://s2-g1.glbimg.com/6Q76333epYrY07mJWCRAMDxxbq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/c/gCEXD5SDGggBOSVJqPCA/globo-canal-4-20261203-2000-frame-110555.jpeg"
+    },
+    {
+      "titulo": "PM que abriu fogo contra amigos e matou jovem em van no DF vira réu",
+      "imagem": "https://s2-g1.glbimg.com/fQSSPMAmLlTu0Mr8Z62KCaprdVQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/e/PZnax8TsGdAej5VZCvOA/fotojet-9-.jpg"
+    },
+    {
+      "titulo": "Queimadas no Pará: Justiça manda PF investigar incêndios e obriga governo a divulgar qualidade do ar",
+      "imagem": "https://s2-g1.glbimg.com/HH8ewXr8xHQmlwTSm4slTL1Hc-A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/7/bxp3sVQmqATsF1zLWWnw/6byr6394xz2xnexybswi7r9nm6g7ru5wgskgteyi.webp"
+    },
+    {
+      "titulo": "Lotofácil 3845: seis apostas de MT acertam 14 números e levam quase R$ 2 mil",
+      "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png"
+    },
+    {
+      "titulo": "Idoso que perdeu perna em colisão com caminhonete no AC morre 5 dias após acidente",
+      "imagem": "https://s2-g1.glbimg.com/GMx3Uyqz6Lub-6dNByM2yq8dg2Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/6/2CIaYiRquAJGv86BpU9w/midia-de-distribuicao-g1-55-.png"
+    },
+    {
+      "titulo": "Torcedor morre e 3 ficam feridos em confronto após jogo entre Santos e Botafogo na Baixada Santista",
+      "imagem": "https://s2-g1.glbimg.com/aWXuz905gdBjjisbIP3HfBATWHE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/X/HpczSoROapZnZDL9o0dQ/globo-canal-4-20261203-2000-frame-97804.jpeg"
+    },
+    {
+      "titulo": "Resumão diário do JN: Congresso promulga PEC da Segurança; ONU afirma que El Niño deve atingir força máxima em janeiro e pode se estender até maio",
+      "imagem": "https://s2-g1.glbimg.com/TdgdJdEM3JRrBbaV1hw7IRhavzk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/K/veduPgSMS9lmE0MbwC1Q/resumao-jn-capa.png"
+    },
+    {
+      "titulo": "ONU alerta que há 80% de probabilidade de que o El Niño mais forte da história dure até maio de 2027",
+      "imagem": "https://s2-g1.glbimg.com/pa0-6ih_zwU-woROTIlfFPfn9sw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/b/BFE4XuSnqymDbFQkaNnw/globo-canal-4-20261203-2000-frame-96052.jpeg"
+    },
+    {
+      "titulo": "Mega-Sena 3094: aposta única de MT acerta cinco números e ganha R$ 20 mil; prêmio principal acumula",
+      "imagem": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png"
+    },
+    {
+      "titulo": "Mega-Sena 3094: aposta simples da Grande Florianópolis fica a um número de prêmio de R$ 95 milhões",
+      "imagem": "https://s2-g1.glbimg.com/1HlgzcSC8fHrJ4OS6DBSzHmpHGc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/Q/m3ZrVwSGODxR3FHBrrvA/captura-de-tela-2026-12-03-210415.png"
+    },
+    {
+      "titulo": "Matrícula escolar em Manaus exige declaração de vacinação atualizada para crianças e adolescentes",
+      "imagem": "https://s2-g1.glbimg.com/9DQ5tb40FE8wa6AT7y49iPKWanI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/W/FuKMEVTvi9yhYZidgknQ/semsa-manaus-declaracao-vacinal-matricula-2-2048x1457.jpg"
+    },
+    {
       "titulo": "Resultados das Loterias Caixa",
       "imagem": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png"
     },
     {
-      "titulo": "Concertos EPTV 2026: ingressos para espetáculo que celebra Brasil e China começam a ser distribuídos em Campinas",
-      "imagem": "https://s2-g1.glbimg.com/LXSpZjp4GYB7_Mw21W4px-sGuig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Q/joLRanQmiRcWvAKZ7cSA/concerto-campinas.jpg"
+      "titulo": "Arquidiocese de Salvador promove concurso de presépios; saiba como participar",
+      "imagem": "https://s2-g1.glbimg.com/GT7Js-f4wT3wLvl34WT-J9iMBwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/U/95sEAKQYquy66GtkUMnw/bg-preto.png"
     },
     {
-      "titulo": "Detento que fugiu de presídio é capturado após pular em rio no litoral de SP; VÍDEO",
-      "imagem": "https://s2-g1.glbimg.com/vJerVukjVvwL1vR9OdLu0-VxA-E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/u/QW09gqQwuhJ5BGAaGzaQ/preso-rio.jpg"
+      "titulo": "Congresso promulga PEC da Segurança; Geraldo Alckmin defende foco em inteligência",
+      "imagem": "https://s2-g1.glbimg.com/erJ_OvaNuZVGu_DwnriAmTzrfY4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/v/mV2hI8SjGIUQUzyQeJnQ/globo-canal-4-20261203-2000-frame-80269.jpeg"
     },
     {
-      "titulo": "Cabeleireira agredida por homem é levada para UPA e some após sair da unidade de saúde no AC",
-      "imagem": "https://s2-g1.glbimg.com/pvlKJ02wz6ErhmPX-ZCpSC_0w2M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/3/9OKFn4Q8WcG4YL5fOsBg/nao-apagar-montagem-estadual-2-.png"
+      "titulo": "Homem é preso suspeito de vender atestados médicos falsos por R$ 300 em Abaetetuba, no PA",
+      "imagem": "https://s2-g1.glbimg.com/p-VMjoQLqYq9eQYdCmYhpcbQhGI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/i/d/4K2JZYRmKSFnXI6TfSSw/aaa.png"
     },
     {
-      "titulo": "Grupo é indiciado por desviar R$ 64 mil de empresa de polpa de frutas em Boa Vista",
-      "imagem": "https://s2-g1.glbimg.com/KOgiqza4SMbX54VaXzP0HiDbMd8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/h/q/BIz7F0SBGqcUrlvKo8PQ/suspeito-foi-preso-pela-policia-civil.jpeg"
+      "titulo": "Ministério Público faz audiência em Belém para discutir abastecimento de água e esgoto",
+      "imagem": "https://s2-g1.glbimg.com/gyK05atP7VOh5tQS_6NjzBYJBCk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/H/q/4hrBegTXmX65sAXQAaEg/up-ag-63863-6f7586f2-deac-53ac-98dd-de47fbc2b59d.jpg"
     },
     {
-      "titulo": "Palhinha, ídolo do São Paulo, morre aos 58 anos",
-      "imagem": "https://s2-g1.glbimg.com/r_WZ_c_4zCUd0qyLMdAcUE6Dufk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/S/1KsuugS1O9aCgfTN58pA/globo-canal-4-20261202-2000-frame-50098.jpeg"
+      "titulo": "Inscrições para concurso Deusa do Ébano 2027 terminam neste sábado",
+      "imagem": "https://s2-g1.glbimg.com/EK0s2iZswEYPK8Ymqe76y7nPEBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/e/91k8eBRQmyhYHkORLrNg/tres-mulheres-tres-historias-um-mesmo-territorio-de-potencia-o-podio-da-noite-da-beleza-negr-3-.jpg"
     },
     {
-      "titulo": "Senado Federal aprova projeto que proíbe qualquer alteração no texto da Bíblia Sagrada",
-      "imagem": "https://s2-g1.glbimg.com/0LlLyGcedRSrIKfxSKY53wFwmzo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/l/5/LsrRfzTpGW6BFSFieErw/captura-de-tela-2023-08-25-080918.png"
+      "titulo": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
+      "imagem": "https://s2-g1.glbimg.com/G9FqRhGEi6XbpjI7aPBEXs4fnMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/buPHArRkWwcvnTMZussQ/discord-1200.jpg"
     },
     {
-      "titulo": "Senai oferece curso gratuito de Design Gráfico Digital para PcD; saiba como se inscrever",
-      "imagem": "https://s2-g1.glbimg.com/DFAgsADapf2t7grJP75Al4W84Uk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/H/sTnCosTbWRmhoVlpkQAw/whatsapp-image-2026-11-05-at-15.26.39.jpg"
+      "titulo": "Facções criminosas estão em mais da metade das cidades da Amazônia Legal",
+      "imagem": "https://s2-g1.glbimg.com/rh0WjzVfHpuLoc1WAKJJUXkD-00=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/c/5F2ja6Su6afxqQBoi5PQ/globo-canal-4-20261203-2000-frame-75037.jpeg"
     },
     {
-      "titulo": "Criança de 6 anos morre após descarga elétrica supostamente provocada por bomba em riacho no MA",
-      "imagem": "https://s2-g1.glbimg.com/9C7zXX2IghQfn1KfPIREU2YOGug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/f/Kifjo0Rw6h9aE1mhbATQ/montagens-1920-x-1080-px-1-.png"
+      "titulo": "Condomínio é invadido 2 vezes em menos de 48h no Jardim Nova Aliança em Ribeirão Preto; VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/5ppkwkulrLfuflhIpbjv-lidYgM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/W/5iqvAORWqPOW9epU8zjw/vlcsnap-2026-12-03-21h16m45s295.png"
     },
     {
-      "titulo": "Fumaça de incêndios florestais faz qualidade do ar atingir índices alarmantes em 13 municípios do oeste do Pará",
-      "imagem": "https://s2-g1.glbimg.com/pz6tpEvrcIPperuDJ4iqhZ4gDhw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/9/GZDfCoTEy04d0QWncULw/globo-canal-4-20261202-2000-frame-35184.jpeg"
+      "titulo": "Pesquisadores que atuam na região amazônica ouvidos pelo JN defendem medidas mais drásticas de combate às queimadas",
+      "imagem": "https://s2-g1.glbimg.com/ru1VyJQ09wRSo_CgegQCq_HkeNw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/8/BrM1GuS0yaWpvkhGGXWw/globo-canal-4-20261203-2000-frame-72878.jpeg"
     },
     {
-      "titulo": "Paraíba terá ponto facultativo na véspera do feriado de Nossa Senhora da Conceição para servidores públicos",
-      "imagem": "https://s2-g1.glbimg.com/JYT9brZ0LtoFagqBo_9nZB0Kkzc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/D/A/Faz7Z1SIOCsy8SXc2etw/centro-administrativo-pb-foto-claudio-cesar-3.jpg"
+      "titulo": "Rios do AM devem subir entre dezembro e janeiro, mas El Niño mantém alerta climático para 2027, diz Defesa Civil",
+      "imagem": "https://s2-g1.glbimg.com/2jOaxCxicdqWVhcGshHHDd94o8A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/0/aB9l5yQOeDt37dgPLEow/rio-seca-amazonas.jpg"
     },
     {
-      "titulo": "Idosa é resgatada de trabalho análogo à escravidão após pelo menos 30 anos sem salário na Bahia",
-      "imagem": "https://s2-g1.glbimg.com/Ts9J53U3jwEGyO4Y3Ewmb1EkFnU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/B/ZsLvVOTOmIc109soz6Og/foto-2-uruguai-8-.png"
+      "titulo": "PEC da Segurança abre caminho para criação de polícias municipais; veja cidades da Grande SP que já aprovaram mudança",
+      "imagem": "https://s2-g1.glbimg.com/jOv3cWi8l3yNqgusv-HeIfkadxA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/E/P/UdBMuyQqAAMFHO2QPzjQ/image00008.jpeg"
     },
     {
-      "titulo": "Avô suspeito de estuprar seis netas e outras duas crianças é preso no extremo sul da Bahia",
-      "imagem": "https://s2-g1.glbimg.com/Pl_9f2jB3JvyxBezOSX2EmfaVec=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/D/pxm9zPSSCqg1g5kOB9tg/whatsapp-image-2026-12-02-at-20.42.47.jpg"
+      "titulo": "Veja o que fazer em Belém: 20 anos de Super Pop, eventos geek, exposição de Michelangelo, e mais",
+      "imagem": "https://s2-g1.glbimg.com/8osxcAahX0bnfbKjO55N2ftReBk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/t/TqthuZT2Szl7qJbSBq2g/1796340607115048.jpg"
     },
     {
-      "titulo": "Homem é preso por tentar matar a ex-mulher pela segunda vez no interior do Ceará",
-      "imagem": "https://s2-g1.glbimg.com/EDOtHHx319fZ5SjiStdMl6UWeaI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/7/sY8WeRQfAegew3S9mnEg/preso-quixada.jpg"
+      "titulo": "Mega-Sena 3094 acumula e prêmio vai a R$ 130 milhões; confira os números sorteados",
+      "imagem": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg"
     },
     {
-      "titulo": "Nos EUA, parlamentares manifestam frustração com sabatina do chefe da Nvidia",
-      "imagem": "https://s2-g1.glbimg.com/kZPGOjVmyCbNLYNjfJLGE4NUTNk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/v/4RP6mvQEWHIXZRa7FVHg/globo-canal-4-20261202-2000-frame-20839.jpeg"
-    },
-    {
-      "titulo": "Volkswagen confirma T-Roc como seu primeiro carro híbrido flex nacional para 2027",
-      "imagem": "https://s2-g1.glbimg.com/WeARsetU1dEL3TXHvnUs_x9dnu0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/a/5j9BrBTBiaX30BAJltJw/foto-teaser-1-volkswagen-t-roc.jpg"
-    },
-    {
-      "titulo": "Resumão diário do JN: Economia brasileira desacelera depois de cinco anos de crescimento; fumaça dos incêndios faz qualidade do ar em Santarém, no Pará, atingir pior nível da história",
-      "imagem": "https://s2-g1.glbimg.com/TdgdJdEM3JRrBbaV1hw7IRhavzk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/K/veduPgSMS9lmE0MbwC1Q/resumao-jn-capa.png"
-    },
-    {
-      "titulo": "Telefone fora do gancho ajudava a barrar concorrentes em esquema do PCC para fraudar licitações de prefeituras da Grande SP",
-      "imagem": "https://s2-g1.glbimg.com/SjD55l0S9RHQ9JPVtC6Xbj7pldg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/S/PmL8zGRfyuBR2Q09Cqdg/globo-canal-4-20261202-2000-frame-31423.jpeg"
-    },
-    {
-      "titulo": "Contratado por genro das vítimas, matador de aluguel é condenado a mais de 90 anos de prisão por matar casal na antevéspera do Natal",
-      "imagem": "https://s2-g1.glbimg.com/cNtKEs7CrVZIWM8eA5OrAWnvxuw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/J/AFz0NQQkCMvwCxrhzBgg/imagens-2025-01-20t103652.995.png"
-    },
-    {
-      "titulo": "Temporal com ventos fortes destelha dois imóveis em Levy Gasparian",
-      "imagem": "https://s2-g1.glbimg.com/7-uF4T-nnG0a8hRgopefdcGeN-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/5/qVg47WR6yMWbSWfNBJig/whatsapp-image-2026-12-02-at-18.15.54.jpeg"
-    },
-    {
-      "titulo": "Polícia encontra professora da rede municipal de Campina Grande que estava desaparecida",
-      "imagem": "https://s2-g1.glbimg.com/G1UrKbTIU2F3dpaz4eWP5oF6FR0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/x/VqoF3BRSOFRanm57ZHtA/whatsapp-image-2026-12-02-at-11.45.08.jpeg"
-    },
-    {
-      "titulo": "Preso pela PF com quase 1 tonelada de maconha é solto por juiz um dia após perseguição em MS",
-      "imagem": "https://s2-g1.glbimg.com/FfDz_HWqZ416W_bhldawzFRq9lI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/w/ZoQJTJSamj63RGI05mNw/design-sem-nome-2026-12-02t191141.398.jpg"
-    },
-    {
-      "titulo": "Mercosul: presidentes dos 5 países integrantes se reúnem em meio a incertezas e desafios para a unidade do bloco",
-      "imagem": "https://s2-g1.glbimg.com/IsYdzKsUv5ymoFndEv4QHea41wg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/w/PmvxZJSZa2YQ7fdBz3Ag/globo-canal-4-20261202-2000-frame-14102.jpeg"
-    },
-    {
-      "titulo": "Caso Isabelle Caracristi: namorado vira réu na Justiça por violência psicológica e fraude processual",
-      "imagem": "https://s2-g1.glbimg.com/QIdxp6ECcRQUHXwgQFM8d0tRJjA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/d/RmlLARTee1lTCw8i7tAQ/isabelle-caracristi-joao-munhoz.jpg"
-    },
-    {
-      "titulo": "STJ determina que Justiça de SP encaminhe Milton Leite a hospital em até 48 horas para exames",
-      "imagem": "https://s2-g1.glbimg.com/BjSj6A0hwL-ZJ2rVwdfNMlVsU4s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/B/xDBsTBRYmAmxS2sjj9Ew/videoframe-797773.png"
-    },
-    {
-      "titulo": "Árvore de Mirassol é acesa em Natal; veja imagens",
-      "imagem": "https://s2-g1.glbimg.com/8rX54wC-hQ695oqYaTBOQ0WnCvE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/E/XsiKIAT26k1rAepiZUmA/whatsapp-image-2026-12-02-at-20.17.26.jpeg"
-    },
-    {
-      "titulo": "Idoso pega mais de 9 anos de prisão por matar homem em situação de rua; VÍDEO mostra crime",
-      "imagem": "https://s2-g1.glbimg.com/HA31JAEiRikSoYY_A9pgK_fEifg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/p/Cg9KExTiierRW1X3JfMg/midia-de-distribuicao-g1-2026-03-16t193347.409.jpg"
-    },
-    {
-      "titulo": "Cidade na Bahia registra aumento de quase 300% nos casos de Covid-19 em novembro",
-      "imagem": "https://s2-g1.glbimg.com/LM9oIbYIrY_lNiu5oAk7yV7FPvg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/u/uyG3HUTcAAgl1kjWLYfQ/0-20-p00211-poupa-rio-teste-pcr-covid-18112020-1.mxf.png"
-    },
-    {
-      "titulo": "Durigan diz que atual equipe econômica trabalha para concluir pacote de medidas para enviar ainda em 2026 ao Congresso",
-      "imagem": "https://s2-g1.glbimg.com/SCbjrbAwK0sAg-kxG0OZ9lHhJY8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/f/dfYFAFQBejcxQPQHWHCg/globo-canal-4-20261202-2000-frame-12273.jpeg"
-    },
-    {
-      "titulo": "STJ absolve conselheiro Ari Moutinho em ação por ofensas contra Yara Lins, presidente do TCE-AM",
-      "imagem": "https://s2-g1.glbimg.com/0lAnvDxN8xuNqRMXngd4cdKbbZ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/J/n/NEfWSuSMW4HlRmAU0t0w/whatsapp-image-2023-10-06-at-11.02.30.jpeg"
+      "titulo": "Polícia recupera carro roubado com placas clonadas e prende suspeito em São Luís",
+      "imagem": "https://s2-g1.glbimg.com/n73OFML1xTvicGZ83W4q5Rn8L08=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/c/kBzll2QaejecX01JS92A/montagens-1920-x-1080-px-4-.png"
     }
   ],
-  "atualizadoEm": "2026-12-03T00:49:58.661Z"
+  "atualizadoEm": "2026-12-04T01:42:04.934Z"
 }
