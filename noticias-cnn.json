@@ -1,6 +1,94 @@
 {
   "noticias": [
     {
+      "titulo": "Final da Copa do Brasil tem prorrogação? Veja regra para Grêmio x Palmeiras",
+      "imagem": null
+    },
+    {
+      "titulo": "Embrapa: Agricultura ganhou status de segurança nacional para a China",
+      "imagem": null
+    },
+    {
+      "titulo": "Ansiedade vira problema quando afeta concentração, diz psiquiatra a Kalil",
+      "imagem": null
+    },
+    {
+      "titulo": "Mega da Virada 2026: Veja quanto custa apostar em até 20 números",
+      "imagem": null
+    },
+    {
+      "titulo": "Embargo da UE ameaça mercado de US$ 1,8 bilhão para carnes brasileiras",
+      "imagem": null
+    },
+    {
+      "titulo": "Grêmio pode virar maior campeão da Copa do Brasil; Palmeiras quer 5º título",
+      "imagem": null
+    },
+    {
+      "titulo": "Presidência de Jango foi marcada por breve experiência parlamentarista",
+      "imagem": null
+    },
+    {
+      "titulo": "Mega da Virada 2026: O que dá para comprar com prêmio de R$ 1 bilhão",
+      "imagem": null
+    },
+    {
+      "titulo": "Empresas alertam para novos aumentos no preço dos alimentos nos EUA em 2027",
+      "imagem": null
+    },
+    {
+      "titulo": "Mega-Sena 3094: Sorteio deste domingo (6) pode pagar R$ 130 milhões",
+      "imagem": null
+    },
+    {
+      "titulo": "Congresso prioriza pauta econômica e redução da maioridade antes de recesso",
+      "imagem": null
+    },
+    {
+      "titulo": "Reformas de base propostas por Jango ainda ecoam 50 anos após sua morte",
+      "imagem": null
+    },
+    {
+      "titulo": "Ameaça à criptografia acelera planos de proteção e faz moedas despencarem",
+      "imagem": null
+    },
+    {
+      "titulo": "Dino sinaliza julgamento conjunto sobre escala 5&#215;2 antes de transição",
+      "imagem": null
+    },
+    {
+      "titulo": "50 anos da morte de Jango: filho fala à CNN sobre suspeitas de assassinato",
+      "imagem": null
+    },
+    {
+      "titulo": "Câncer de pele: campanha na Paulista distribui 2 mil kits de protetor solar",
+      "imagem": null
+    },
+    {
+      "titulo": "São Paulo terá transporte público gratuito durante 2ª fase da Fuvest",
+      "imagem": null
+    },
+    {
+      "titulo": "CCXP 2026: anúncios de &#8220;Vought: A Origem&#8221; e &#8220;Frisco King&#8221; dominam 3º dia",
+      "imagem": null
+    },
+    {
+      "titulo": "Cidade do Pará tem mais de 400 internações por fumaça; 42 nas últimas 24h",
+      "imagem": null
+    },
+    {
+      "titulo": "Sem Sylvester Stallone, Samuel L. Jackson é ovacionado por fãs na CCXP 26",
+      "imagem": null
+    },
+    {
+      "titulo": "Jensen Ackles leva fãs da CCXP26 à loucura na 1ª visita: &#8216;Obrigado, Brasil&#8217;",
+      "imagem": null
+    },
+    {
+      "titulo": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
+      "imagem": null
+    },
+    {
       "titulo": "Operação resgata quase 400 animais silvestres no oeste da Bahia",
       "imagem": null
     },
@@ -31,95 +119,7 @@
     {
       "titulo": "Manifesto no Brasil pede apoio diplomático às mulheres do Afeganistão",
       "imagem": null
-    },
-    {
-      "titulo": "Bolsonaro deverá fazer fisioterapia intensiva após alta, diz médico",
-      "imagem": null
-    },
-    {
-      "titulo": "IBGE traça novo perfil-sintese do Brasil: mulher preta de meia-idade",
-      "imagem": null
-    },
-    {
-      "titulo": "Fumar maconha é &#8216;provavelmente cancerígeno&#8217;, diz nova classificação da OMS",
-      "imagem": null
-    },
-    {
-      "titulo": "Bolsonaro recebe alta e deixa hospital em Brasília após 15 dias",
-      "imagem": null
-    },
-    {
-      "titulo": "Raphinha brilha, Barcelona goleia Celta e se isola na liderança de LaLiga",
-      "imagem": null
-    },
-    {
-      "titulo": "Itália diz que empresas devem mapear sistemas de criptografia",
-      "imagem": null
-    },
-    {
-      "titulo": "Depressão não tratada aumenta risco de demência, alerta Kalil e psiquiatras",
-      "imagem": null
-    },
-    {
-      "titulo": "Novo escorpião é descoberto no deserto do Atacama e chama atenção de pesquisadores; espécie foi encontrada em ambientes vulcânicos",
-      "imagem": null
-    },
-    {
-      "titulo": "Séries “Arcanjo Renegado&#8221; e &#8220;Emergência 53&#8221; são destaques na CCXP 26",
-      "imagem": null
-    },
-    {
-      "titulo": "Pescador fica ilhado após subida da maré em São Vicente; veja resgate",
-      "imagem": null
-    },
-    {
-      "titulo": "Lorient bate Strasbourg fora de casa e dá salto na tabela da Ligue 1",
-      "imagem": null
-    },
-    {
-      "titulo": "Quase 90% das praias de Salvador estão impróprias para banho",
-      "imagem": null
-    },
-    {
-      "titulo": "NSA alerta para transformação da segurança de dados e criptografia pela IA",
-      "imagem": null
-    },
-    {
-      "titulo": "Warren Buffett é sepultado em Omaha; filho anuncia homenagem pública",
-      "imagem": null
-    },
-    {
-      "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "Google e Mozilla decidem abandonar padrão criptográfico",
-      "imagem": null
-    },
-    {
-      "titulo": "OpenAI e Anthropic intensificam esforços contra ataques à criptografia",
-      "imagem": null
-    },
-    {
-      "titulo": "Morre Marlyne Barrett, de &#8220;Chicago Med&#8221;, aos 48 anos, diz site",
-      "imagem": null
-    },
-    {
-      "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança",
-      "imagem": null
-    },
-    {
-      "titulo": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
-      "imagem": null
-    },
-    {
-      "titulo": "PT de Minas anuncia oposição programática ao governo de Cleitinho",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;Eternidade&#8221;: viúva de Rick homenageia cantor, que faria 60 anos hoje",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-06T01:26:23.766Z"
+  "atualizadoEm": "2026-12-06T09:13:51.560Z"
 }
