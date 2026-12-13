@@ -1,6 +1,86 @@
 {
   "noticias": [
     {
+      "titulo": "PMEs crescem no e-commerce, mas apenas 9% priorizam a logística",
+      "imagem": null
+    },
+    {
+      "titulo": "Mulheres negras são alvo de quase 60% das agressões físicas na política",
+      "imagem": null
+    },
+    {
+      "titulo": "Cegueira evitável: catarata, glaucoma e retinopatia diabética no SUS",
+      "imagem": null
+    },
+    {
+      "titulo": "Cerca de 40% dos ataques políticos a mulheres ocorrem no ambiente digital",
+      "imagem": null
+    },
+    {
+      "titulo": "Dor crônica na coluna gera outros problemas? Kalil e especialistas explicam",
+      "imagem": null
+    },
+    {
+      "titulo": "Água-viva considerada imortal revela segredo para rejuvenescer e pode ajudar cientistas a entender como reverter o envelhecimento",
+      "imagem": null
+    },
+    {
+      "titulo": "Afogamento: os sinais que pouca gente reconhece e o que fazer",
+      "imagem": null
+    },
+    {
+      "titulo": "Mega-Sena 3098: concurso deve pagar R$ 12 milhões neste domingo (13)",
+      "imagem": null
+    },
+    {
+      "titulo": "Alas digitais do bolsonarismo disputam poder na direita, diz pesquisadora",
+      "imagem": null
+    },
+    {
+      "titulo": "Agente da Meta, Muse supera ChatGPT e soma 51% das compras feitas por IA",
+      "imagem": null
+    },
+    {
+      "titulo": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
+      "imagem": null
+    },
+    {
+      "titulo": "Unesp 2027: 2ª fase do vestibular acontece neste domingo e segunda-feira",
+      "imagem": null
+    },
+    {
+      "titulo": "5&#215;2, dosimetria, caso Master: as pautas pendentes no STF antes do recesso",
+      "imagem": null
+    },
+    {
+      "titulo": "Como o regulamento da FIA em 2026 mudou os carros da Fórmula 1",
+      "imagem": null
+    },
+    {
+      "titulo": "Natal no Alvorada vira palco para Lula acenar ao centrão e ampliar base",
+      "imagem": null
+    },
+    {
+      "titulo": "MPF questiona nova operação de segurança nas praias do Rio de Janeiro",
+      "imagem": null
+    },
+    {
+      "titulo": "PRF é atropelado por homem bêbado durante ação contra embriaguez ao volante",
+      "imagem": null
+    },
+    {
+      "titulo": "Gilmar defende manter no plenário ação sobre afastamento da cúpula da PF",
+      "imagem": null
+    },
+    {
+      "titulo": "Profissional desaparece no mar durante evento esportivo em Copacabana (RJ)",
+      "imagem": null
+    },
+    {
+      "titulo": "RS: Sobreviventes de naufrágio improvisaram jangada com botijões de gás",
+      "imagem": null
+    },
+    {
       "titulo": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
       "imagem": null
     },
@@ -39,87 +119,7 @@
     {
       "titulo": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
       "imagem": null
-    },
-    {
-      "titulo": "PM prende trio com 300 kg de folhas de coca da Bolívia para São Paulo",
-      "imagem": null
-    },
-    {
-      "titulo": "Novo algoz: Mamelodi repete Mazembe, Raja e Al-Hilal no Mundial de Clubes",
-      "imagem": null
-    },
-    {
-      "titulo": "Relembre times brasileiros que foram eliminados cedo no Mundial de Clubes",
-      "imagem": null
-    },
-    {
-      "titulo": "Timberlake ainda não se arrepende do que aconteceu com Britney Spears",
-      "imagem": null
-    },
-    {
-      "titulo": "Salário mínimo deve ter alta de 7,5% e chegar a R$ 1.743 em 2027",
-      "imagem": null
-    },
-    {
-      "titulo": "PSG x Mamelodi Sundowns: horário e onde assistir final do Intercontinental",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;O ponto central é o gatilho&#8221;: Especialista avalia impacto do ajuste fiscal",
-      "imagem": null
-    },
-    {
-      "titulo": "Palmeiras perde para o Mamelodi nos pênaltis e dá adeus ao sonho mundial",
-      "imagem": null
-    },
-    {
-      "titulo": "O que é rabdomiólise, que levou resgatado de naufrágio no RS à morte",
-      "imagem": null
-    },
-    {
-      "titulo": "Cleitinho retira R$ 15 milhões em patrocínios para Carnaval de BH",
-      "imagem": null
-    },
-    {
-      "titulo": "VÍDEO: turista do Rio é esfaqueado por morador de rua na Augusta, em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "Quais são os maiores desafios para o Lula 4? Especialista responde",
-      "imagem": null
-    },
-    {
-      "titulo": "Índia isenta açúcar bruto de imposto para conter alta de preços",
-      "imagem": null
-    },
-    {
-      "titulo": "Dirigente do Fed alerta para pressão em preços e repasse aos clientes",
-      "imagem": null
-    },
-    {
-      "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6&#215;1",
-      "imagem": null
-    },
-    {
-      "titulo": "Cristiano Ronaldo marca em vitória do Al-Nassr e chega a gol 989",
-      "imagem": null
-    },
-    {
-      "titulo": "Fed pode precisar ser mais agressivo se inflação piorar, diz Goolsbee",
-      "imagem": null
-    },
-    {
-      "titulo": "RJ: Motorista é resgatado após ser feito refém por &#8220;Gangue do Mounjaro&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Rodrigo Caetano se manifesta após anúncio de saída da CBF; veja",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;Vingadores: Doutor Destino&#8221;: diretor indica 2 obras para assistir antes",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-12T23:39:19.767Z"
+  "atualizadoEm": "2026-12-13T10:17:29.005Z"
 }
