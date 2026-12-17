@@ -1,6 +1,98 @@
 {
   "noticias": [
     {
+      "titulo": "Aditivos podem ampliar a durabilidade de ligantes asfálticos",
+      "imagem": null
+    },
+    {
+      "titulo": "Homem levado por enxurrada em Cajamar (SP) é encontrado dormindo em casa",
+      "imagem": null
+    },
+    {
+      "titulo": "Máquinas chinesas ampliam participação no Brasil e preocupam indústria",
+      "imagem": null
+    },
+    {
+      "titulo": "Temporal no RJ causa alagamentos, queda de árvores e mobiliza Defesa Civil",
+      "imagem": null
+    },
+    {
+      "titulo": "Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
+      "imagem": null
+    },
+    {
+      "titulo": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
+      "imagem": null
+    },
+    {
+      "titulo": "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
+      "imagem": null
+    },
+    {
+      "titulo": "INB mira autossuficiência em urânio, mas ainda faltam regras para parcerias",
+      "imagem": null
+    },
+    {
+      "titulo": "INB espera aval do Ibama em 2026 e mina de urânio no Ceará operando em 2031",
+      "imagem": null
+    },
+    {
+      "titulo": "Congresso vota nesta quinta Orçamento de 2027 com medidas de ajuste fiscal",
+      "imagem": null
+    },
+    {
+      "titulo": "Disputa de poder no STF passa por cima de qualquer regra, diz especialista",
+      "imagem": null
+    },
+    {
+      "titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
+      "imagem": null
+    },
+    {
+      "titulo": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
+      "imagem": null
+    },
+    {
+      "titulo": "Retaliações aos EUA são &#8220;estratégias de pressão&#8221;, diz ex-secretário",
+      "imagem": null
+    },
+    {
+      "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
+      "imagem": null
+    },
+    {
+      "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
+      "imagem": null
+    },
+    {
+      "titulo": "Enem 2026: saiba quando as notas serão divulgadas",
+      "imagem": null
+    },
+    {
+      "titulo": "Vacina contra Mpox não tem como estar em todos os postos, diz governo",
+      "imagem": null
+    },
+    {
+      "titulo": "Governo monitora adesão no Congresso enquanto Lula define nova Esplanada",
+      "imagem": null
+    },
+    {
+      "titulo": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
+      "imagem": null
+    },
+    {
+      "titulo": "Câmara autoriza que jovens de 16 anos dirijam acompanhados de responsáveis",
+      "imagem": null
+    },
+    {
+      "titulo": "Câmara rejeita mudanças do Senado e MP do Desenrola 3.0 vai à sanção",
+      "imagem": null
+    },
+    {
+      "titulo": "Bolsonaro pede redução da pena para 22 anos após STF confirmar dosimetria",
+      "imagem": null
+    },
+    {
       "titulo": "Ônibus perde o controle e arrasta pilha de carros no centro de São Paulo",
       "imagem": null
     },
@@ -27,99 +119,7 @@
     {
       "titulo": "Fisiculturista Gorila Albino morre aos 28 anos após AVC",
       "imagem": null
-    },
-    {
-      "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
-      "imagem": null
-    },
-    {
-      "titulo": "Waack: Guerra no STF transforma a Justiça em ringue",
-      "imagem": null
-    },
-    {
-      "titulo": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios",
-      "imagem": null
-    },
-    {
-      "titulo": "Senado muda medida provisória do Desenrola 3.0 e texto retorna à Câmara",
-      "imagem": null
-    },
-    {
-      "titulo": "Senado aprova projeto sobre catadores com R$ 1,54 bi em &#8220;jabutis&#8221; fiscais",
-      "imagem": null
-    },
-    {
-      "titulo": "Após derrota no STF, Paes manterá na Justiça disputa por 2º turno no RJ",
-      "imagem": null
-    },
-    {
-      "titulo": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
-      "imagem": null
-    },
-    {
-      "titulo": "Mpox no nordeste: Piauí registra quase 20 casos da doença",
-      "imagem": null
-    },
-    {
-      "titulo": "Análise: escala 5&#215;2 pode elevar custos do setor de serviços em até 6,6%",
-      "imagem": null
-    },
-    {
-      "titulo": "Ministério do Trabalho apura naufrágio de embarcação pesqueira no RS",
-      "imagem": null
-    },
-    {
-      "titulo": "Após incêndio, lojistas da 25 de Março sofrem com chuvas e usam comportas",
-      "imagem": null
-    },
-    {
-      "titulo": "Homem desaparece após ser arrastado por correnteza de rio em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "PIB da Argentina recua 1,6% no 3º tri, na segunda retração seguida",
-      "imagem": null
-    },
-    {
-      "titulo": "Veracel Celulose integra floresta, lavoura e pecuária no sul da Bahia",
-      "imagem": null
-    },
-    {
-      "titulo": "Deputados aprovam lei e zeram IPVA de motos com até 180 cilindradas no RJ",
-      "imagem": null
-    },
-    {
-      "titulo": "Raízen anuncia nova administração e avança em recuperação extrajudicial",
-      "imagem": null
-    },
-    {
-      "titulo": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
-      "imagem": null
-    },
-    {
-      "titulo": "Câmara de SP aprova mudança de nome da GCM para Polícia Municipal",
-      "imagem": null
-    },
-    {
-      "titulo": "Febraban critica projeto que obriga bancos a manter contas de investigados",
-      "imagem": null
-    },
-    {
-      "titulo": "PT declara apoio à reeleição de Alcolumbre na presidência do Senado",
-      "imagem": null
-    },
-    {
-      "titulo": "Após G20, Brasil ainda não tem data para dar aval a novo embaixador dos EUA",
-      "imagem": null
-    },
-    {
-      "titulo": "Lei que pune bancos favorece o crime, diz presidente da Febraban à CNN",
-      "imagem": null
-    },
-    {
-      "titulo": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-17T03:32:32.065Z"
+  "atualizadoEm": "2026-12-17T10:33:51.976Z"
 }
