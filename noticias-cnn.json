@@ -1,6 +1,102 @@
 {
   "noticias": [
     {
+      "titulo": "Ônibus perde o controle e arrasta pilha de carros no centro de São Paulo",
+      "imagem": null
+    },
+    {
+      "titulo": "Cotado para o MEC, Fonteles é diplomado governador reeleito do Piauí",
+      "imagem": null
+    },
+    {
+      "titulo": "Plano de Musk para 1 milhão de satélites pode reduzir dependência de recursos terrestres e abrir oportunidades para o Brasil, avaliam especialistas",
+      "imagem": null
+    },
+    {
+      "titulo": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
+      "imagem": null
+    },
+    {
+      "titulo": "Câmara aprova projeto que muda divisão de custos de baterias elétricas",
+      "imagem": null
+    },
+    {
+      "titulo": "São Paulo tem dia de caos com chuva, alagamentos e trânsito paralisado",
+      "imagem": null
+    },
+    {
+      "titulo": "Fisiculturista Gorila Albino morre aos 28 anos após AVC",
+      "imagem": null
+    },
+    {
+      "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
+      "imagem": null
+    },
+    {
+      "titulo": "Waack: Guerra no STF transforma a Justiça em ringue",
+      "imagem": null
+    },
+    {
+      "titulo": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios",
+      "imagem": null
+    },
+    {
+      "titulo": "Senado muda medida provisória do Desenrola 3.0 e texto retorna à Câmara",
+      "imagem": null
+    },
+    {
+      "titulo": "Senado aprova projeto sobre catadores com R$ 1,54 bi em &#8220;jabutis&#8221; fiscais",
+      "imagem": null
+    },
+    {
+      "titulo": "Após derrota no STF, Paes manterá na Justiça disputa por 2º turno no RJ",
+      "imagem": null
+    },
+    {
+      "titulo": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
+      "imagem": null
+    },
+    {
+      "titulo": "Mpox no nordeste: Piauí registra quase 20 casos da doença",
+      "imagem": null
+    },
+    {
+      "titulo": "Análise: escala 5&#215;2 pode elevar custos do setor de serviços em até 6,6%",
+      "imagem": null
+    },
+    {
+      "titulo": "Ministério do Trabalho apura naufrágio de embarcação pesqueira no RS",
+      "imagem": null
+    },
+    {
+      "titulo": "Após incêndio, lojistas da 25 de Março sofrem com chuvas e usam comportas",
+      "imagem": null
+    },
+    {
+      "titulo": "Homem desaparece após ser arrastado por correnteza de rio em SP",
+      "imagem": null
+    },
+    {
+      "titulo": "PIB da Argentina recua 1,6% no 3º tri, na segunda retração seguida",
+      "imagem": null
+    },
+    {
+      "titulo": "Veracel Celulose integra floresta, lavoura e pecuária no sul da Bahia",
+      "imagem": null
+    },
+    {
+      "titulo": "Deputados aprovam lei e zeram IPVA de motos com até 180 cilindradas no RJ",
+      "imagem": null
+    },
+    {
+      "titulo": "Raízen anuncia nova administração e avança em recuperação extrajudicial",
+      "imagem": null
+    },
+    {
+      "titulo": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
+      "imagem": null
+    },
+    {
       "titulo": "Câmara de SP aprova mudança de nome da GCM para Polícia Municipal",
       "imagem": null
     },
@@ -13,7 +109,7 @@
       "imagem": null
     },
     {
-      "titulo": "Indicado por Trump espera há 6 meses aval do Brasil para assumir embaixada",
+      "titulo": "Após G20, Brasil ainda não tem data para dar aval a novo embaixador dos EUA",
       "imagem": null
     },
     {
@@ -23,103 +119,7 @@
     {
       "titulo": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
       "imagem": null
-    },
-    {
-      "titulo": "Boca Rosa e Giovana Cordeiro trocam declarações após romance",
-      "imagem": null
-    },
-    {
-      "titulo": "Estoque de CPRs cresce 8%, mas número de operações cai 15% em um ano",
-      "imagem": null
-    },
-    {
-      "titulo": "5&#215;2: Cenário é de instabilidade para empresários, diz FecomercioSP",
-      "imagem": null
-    },
-    {
-      "titulo": "Ex-marido de Britney Spears cobra pedido de desculpas de Justin Timberlake",
-      "imagem": null
-    },
-    {
-      "titulo": "JBS Australia firma financiamento de US$ 1,5 bi para ampliar autonomia",
-      "imagem": null
-    },
-    {
-      "titulo": "Virgínia e Zé Felipe pedem alvará judicial para exposição dos filhos",
-      "imagem": null
-    },
-    {
-      "titulo": "Lei da UE cria “duas sojas” e ameaça preços na exportação, alerta setor",
-      "imagem": null
-    },
-    {
-      "titulo": "Flamengo: Jorginho é punido pela Conmebol por doping",
-      "imagem": null
-    },
-    {
-      "titulo": "Aneel aprova R$ 56,4 bilhões para subsídios à energia elétrica em 2027",
-      "imagem": null
-    },
-    {
-      "titulo": "Rafael Guanaes assina contrato com o São Paulo e aguarda anúncio oficial",
-      "imagem": null
-    },
-    {
-      "titulo": "Câmara aprova projeto que pune bancos por negar conta a políticos",
-      "imagem": null
-    },
-    {
-      "titulo": "Após brigas públicas, Luana Piovani posa ao lado de Pedro Scooby; veja",
-      "imagem": null
-    },
-    {
-      "titulo": "MDB declara apoio à reeleição de Alcolumbre na presidência do Senado",
-      "imagem": null
-    },
-    {
-      "titulo": "Prefeitura do RJ amplia Força Municipal na fiscalização dos ônibus",
-      "imagem": null
-    },
-    {
-      "titulo": "SP registra em apenas 72h o equivalente a 20 dias de chuva em dezembro",
-      "imagem": null
-    },
-    {
-      "titulo": "Senado aprova projeto que cria regras para big techs; texto vai à sanção",
-      "imagem": null
-    },
-    {
-      "titulo": "Setor de infraestrutura propõe elevar investimentos a 4% do PIB até 2050",
-      "imagem": null
-    },
-    {
-      "titulo": "Após onda de violência, Salvador proíbe churrasqueira e som alto em praia",
-      "imagem": null
-    },
-    {
-      "titulo": "Sistema Cantareira volta a ultrapassar 70% da capacidade depois de 30 meses",
-      "imagem": null
-    },
-    {
-      "titulo": "Há 136 anos no mesmo estádio, time inglês anuncia nova casa de R$ 9,5 bi",
-      "imagem": null
-    },
-    {
-      "titulo": "Chuvas do período de &#8220;El Niño&#8221; deixam 22 mortos em São Paulo",
-      "imagem": null
-    },
-    {
-      "titulo": "Incertezas sobre fim da 6&#215;1 podem adiar investimentos, diz CBIC",
-      "imagem": null
-    },
-    {
-      "titulo": "Tarcísio: verba da ViaMobilidade pode não estar sendo aplicada corretamente",
-      "imagem": null
-    },
-    {
-      "titulo": "Polícia Militar resgata homem que caiu em rio em Itapevi",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-16T23:34:56.993Z"
+  "atualizadoEm": "2026-12-17T03:32:32.065Z"
 }
