@@ -1,6 +1,82 @@
 {
   "noticias": [
     {
+      "titulo": "Correção nos EUA e pacote fiscal puxam Bolsa para baixo em dezembro",
+      "imagem": null
+    },
+    {
+      "titulo": "Escorpiões no calor: como evitar e o que fazer em caso de picada",
+      "imagem": null
+    },
+    {
+      "titulo": "Sexualidade após câncer: Dr. Kalil explica a importância de se redescobrir",
+      "imagem": null
+    },
+    {
+      "titulo": "Governo desperdiça capital político sem avançar no ajuste fiscal, diz especialista",
+      "imagem": null
+    },
+    {
+      "titulo": "EUA criticam regras da UE e apontam barreiras ao comércio agrícola",
+      "imagem": null
+    },
+    {
+      "titulo": "EUA tentam controlar venda de chips à China: como isso já deu errado antes?",
+      "imagem": null
+    },
+    {
+      "titulo": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
+      "imagem": null
+    },
+    {
+      "titulo": "Fachin superará as guerras de liminares no STF, mas com dificuldades, diz especialista",
+      "imagem": null
+    },
+    {
+      "titulo": "Fachin vê proposta de Gilmar como alternativa para conter &#8220;guerra de liminares&#8221; no STF",
+      "imagem": null
+    },
+    {
+      "titulo": "Supremo precisa de mudança profunda e troca de ministros, diz jurista",
+      "imagem": null
+    },
+    {
+      "titulo": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
+      "imagem": null
+    },
+    {
+      "titulo": "IBGE: mais da metade dos brasileiros de 15 a 59 anos vive em União conjugal",
+      "imagem": null
+    },
+    {
+      "titulo": "Jovens têm maior proporção de pessoas sem religião, aponta IBGE",
+      "imagem": null
+    },
+    {
+      "titulo": "Nova pesquisa mostra que &#8220;Foto 51&#8221;, imagem histórica do DNA feita por Rosalind Franklin, não foi acidente e refuta narrativa de James Watson",
+      "imagem": null
+    },
+    {
+      "titulo": "Satélites da Nasa flagram uma nova faixa de terra na costa de Iwo Jima, no Japão",
+      "imagem": null
+    },
+    {
+      "titulo": "Governo de SP mobiliza gabinete de crise para chuvas no fim de semana",
+      "imagem": null
+    },
+    {
+      "titulo": "Festas de fim de ano podem intensificar sentimentos de tristeza",
+      "imagem": null
+    },
+    {
+      "titulo": "Emendas parlamentares crescem quase 500% em 12 anos e atingem recorde",
+      "imagem": null
+    },
+    {
+      "titulo": "Análise WW: Lula só vai definir ministérios no que resta de 2026, e ajuste fiscal extrapola para o ano que vem",
+      "imagem": null
+    },
+    {
       "titulo": "WSL confirma decisão do título mundial de surfe para sábado (19): &#8220;É dia de finais&#8221;",
       "imagem": null
     },
@@ -43,83 +119,7 @@
     {
       "titulo": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem",
       "imagem": null
-    },
-    {
-      "titulo": "Furto de cabos reduz velocidade dos trens na Linha 9-Esmeralda",
-      "imagem": null
-    },
-    {
-      "titulo": "Biblioteca no centro de SP está entre as melhores do mundo",
-      "imagem": null
-    },
-    {
-      "titulo": "Quem é o diplomata Audo Faleiro, futuro chefe do Itamaraty",
-      "imagem": null
-    },
-    {
-      "titulo": "Palmeiras: Jefté é suspenso por dois anos por doping",
-      "imagem": null
-    },
-    {
-      "titulo": "Incêndio atinge cela na penitenciária de Deolane Bezerra em SP; ventilador pode ter provocado as chamas",
-      "imagem": null
-    },
-    {
-      "titulo": "Avanço da soja no Brasil reduzirá ritmo em 10 anos, mas área ainda crescerá 24%, projeta governo",
-      "imagem": null
-    },
-    {
-      "titulo": "Zucco é diplomado governador do RS em cerimônia do TRE",
-      "imagem": null
-    },
-    {
-      "titulo": "Cientistas do Butantan embarcam em expedição à África para estudar comportamento das cobras mais venenosas do mundo",
-      "imagem": null
-    },
-    {
-      "titulo": "Relator explica como projeto de regulamentação de IA busca proteger direitos dos cidadãos",
-      "imagem": null
-    },
-    {
-      "titulo": "Toda a cidade de São Paulo entra em alerta para alagamentos",
-      "imagem": null
-    },
-    {
-      "titulo": "Brasileirão 2027 terá VAR nos escanteios e pausa maior para hidratação",
-      "imagem": null
-    },
-    {
-      "titulo": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
-      "imagem": null
-    },
-    {
-      "titulo": "Jorge e Mateus cancelam participação no Festival Virada Salvador",
-      "imagem": null
-    },
-    {
-      "titulo": "Senado dos EUA aprova venda de gasolina E15 durante todo o ano",
-      "imagem": null
-    },
-    {
-      "titulo": "Corinthians fecha patrocínio de R$ 24 milhões e quase dobra valor de espaço no peito da camisa",
-      "imagem": null
-    },
-    {
-      "titulo": "Projetos sobre IA e big techs buscam equilibrar ganhos do Brasil, diz secretário da Secom",
-      "imagem": null
-    },
-    {
-      "titulo": "Inscrições para o Sisu 2027 começam em janeiro e abrangem notas das três últimas edições do Enem; saiba as datas",
-      "imagem": null
-    },
-    {
-      "titulo": "Astrônomos descobrem estrela antiga nunca antes vista, que seria descendente direta das primeiras estrelas do Universo",
-      "imagem": null
-    },
-    {
-      "titulo": "Árvore de Natal de Justin Bieber &#8220;desnutrida&#8221; se torna assunto entre fãs que questionam: &#8220;Tá duro?&#8221;",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-19T05:07:34.315Z"
+  "atualizadoEm": "2026-12-19T10:44:57.901Z"
 }
