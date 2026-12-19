@@ -1,125 +1,125 @@
 {
   "noticias": [
     {
-      "titulo": "Mulher é encontrada morta com marcas de tiros dentro de casa na Grande João Pessoa",
-      "imagem": "https://s2-g1.glbimg.com/RyIwyJXVvGk5UQ8fRE64b0cyeo4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/B/jUzaVVQ9qBwvqz1mEYhQ/design-sem-nome.png"
+      "titulo": "Assista ao JRO1 deste sábado, 19",
+      "imagem": "https://s2-g1.glbimg.com/r2z2urJlxaydyfw8Ddmcxdg85mQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/s/QDwVXuQLyCTowuNoCG1A/whatsapp-image-2026-12-19-at-11.12.49.jpeg"
     },
     {
-      "titulo": "Confronto com a PM deixa um morto, um ferido e um preso em Jacarepaguá, na Zona Oeste do Rio",
+      "titulo": "Justiça concede medida protetiva a vereadora ameaçada por colega dentro da Câmara de Santa Rita do Sapucaí, MG",
+      "imagem": "https://s2-g1.glbimg.com/s8SBxscopAOgXrpxmCDEsv_KJSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/i/AQkIgbSZAc8p9yTm8Mzw/dito-pistola.jpg"
+    },
+    {
+      "titulo": "Quatro homens são presos com arma e munições em Alagoa Nova; polícia investiga ligação com homicídio na PB",
+      "imagem": "https://s2-g1.glbimg.com/P_f4Kvl7M7-lTLJKBTs3SjhaoO4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/b/f6ZY3mQwyMFMN3FBD9cQ/whatsapp-image-2026-12-19-at-08.25.00.jpeg"
+    },
+    {
+      "titulo": "'Preconceito era grande', desabafa subtenente que trabalhou como doméstica na infância antes de realizar sonho de entrar na PM",
+      "imagem": "https://s2-g1.glbimg.com/lMG18015EomGbpPPWm2tDC5YEyc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/a/gIiCgASPyLYUqBiBOSaw/copia-de-modelo-foto-fundo-borrado-29-.png"
+    },
+    {
+      "titulo": "Volta Redonda oferece microchipagem gratuita para cães e gatos em mais dois bairros",
+      "imagem": "https://s2-g1.glbimg.com/SjcG7jnjoY0y039ArSL17HzbooQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/I/ZGRdJ0Q3yiUP7pZmHBuA/whatsapp-image-2026-12-19-at-12.08.36.jpeg"
+    },
+    {
+      "titulo": "Padre ferido por caminhão desgovernado recebe alta após 17 dias internado em Ribeirão Preto, SP",
+      "imagem": "https://s2-g1.glbimg.com/-qkKHNY0LDGEp_WuBegc_w2fncw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/R/o2AbaBS6qy2caHmFeVeA/molduras-g1-rp-1-.png"
+    },
+    {
+      "titulo": "Nadadores fazem abraço simbólico em Copacabana em homenagem a socorrista que morreu durante competição",
+      "imagem": "https://s2-g1.glbimg.com/bbYy2v5owTVkoFVSQ6FF4_lxznY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/3/UYGzArQs619CaPlCIBkQ/bdrj-limpo-20261214-0545-frame-169523.jpeg"
+    },
+    {
+      "titulo": "Adolescente morre após sofrer choque elétrico em decoração natalina na Grande Florianópolis",
+      "imagem": "https://s2-g1.glbimg.com/e5gOcQAxQbNVPVAOwdQJHObQOpQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/X/4Z80kAS5mpEli8MXdbhQ/whatsapp-image-2026-12-19-at-11.10.50.jpeg"
+    },
+    {
+      "titulo": "Festas de fim de ano: pesquisa mostra variação nos preços dos principais itens da ceia",
+      "imagem": "https://s2-g1.glbimg.com/MDNi0yPwaSHRMpouaq8mX5hMqi0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/2/O/6qhtffTc6hzhtkg50o8w/10.jpg"
+    },
+    {
+      "titulo": "Violência psicológica, física ou sexual atinge 59 mil mulheres no Amapá, aponta IBGE",
+      "imagem": "https://s2-g1.glbimg.com/gPEY7ccdVNFjE_tqZHMZTmYOGIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/0/NHutjcSlehkm6Eo1cmOQ/edicao-imagens-g1-20-.png"
+    },
+    {
+      "titulo": "Assista aos telejornais da TV Liberal",
       "imagem": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Jaguaquara (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "imagem": "https://s2-g1.glbimg.com/IwA2soyhCN7gPL6WLvUlpBIzgBk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/PZ6BxwRVW3XiDaeg7LLw/previsao-tempo-jaguaquara-2026-12-19-image-today.jpeg"
+      "titulo": "China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama",
+      "imagem": "https://s2-g1.glbimg.com/SCUGKVuwsF69TyjKbvlEaV2pokk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/A/l2gLFnQDeLCeLTWVJuEw/duna-parte-3-anya-taylor-joy-timothee-chalamet.jpg"
     },
     {
-      "titulo": "Litoral da Paraíba tem três trechos de praia impróprios para banho; veja quais",
-      "imagem": "https://s2-g1.glbimg.com/XchgaJ7N1wwhOV3yMY5gQ114m04=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/Q/h/A54phySBiogQsVZoTW6A/joao-pessoa-praia-construcao-civil.jpeg"
+      "titulo": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão",
+      "imagem": "https://s2-g1.glbimg.com/hmT7rc6wUbMn6fyUZUOezrH_D4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/96RjJpQBKy7HUpIGjGog/edicao-imagens-g1-65-.jpg"
     },
     {
-      "titulo": "Previsão do tempo hoje para Cabo de Santo Agostinho (PE): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-      "imagem": "https://s2-g1.glbimg.com/3dbULTCRyOwQceEXqQtsDYhvpQg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/Q/JLbwj3R02AJWcALbkMdA/previsao-tempo-cabo-de-santo-agostinho-2026-12-19-image-today.jpeg"
+      "titulo": "Empresário português preso em Campinas é suspeito de aplicar golpes que movimentaram 4 milhões de euros",
+      "imagem": "https://s2-g1.glbimg.com/YCgDQBk8UgZOI8VtmphcMdgg7HM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/M/h3RO5jTBuDQBV9f57WSA/design-sem-nome-2026-12-18t204154.450.jpg"
     },
     {
-      "titulo": "Carro pega fogo em Salvador e bombeiros resgatam pessoa acamada e animais de residência atingida por fumaça",
-      "imagem": "https://s2-g1.glbimg.com/v4LrwOWFj46qEr-5Ap51iWtKHiU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/s/5l0bBYSxyGnIVKPMhrXw/whatsapp-image-2026-03-13-at-15.14.10-2-.jpg"
+      "titulo": "Condenado 70 anos de prisão por estuprar própria filha criança segue na lista de mais procurados do Brasil",
+      "imagem": "https://s2-g1.glbimg.com/rohk_0qKwOGnLm6HZWTyYIRmXlk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/8/RyBZeDQkA4eAsV5QuO2Q/alamir.jpg"
     },
     {
-      "titulo": "Descarte de resíduos e circulação irregular de veículos: Confira proibições em praias do Litoral paraibano",
-      "imagem": "https://s2-g1.glbimg.com/ROHtTsjsbo60yEJ5D7Vbxqxw-WQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/w/8bL8XUSRWp8mABTnBABw/img3-1-.jpg"
+      "titulo": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença",
+      "imagem": "https://s2-g1.glbimg.com/jUAy3GVPvcZBRP5b5-GFCqZ4DRw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/m/vpoy5KQla2Li8ELAIRVw/crd-vacina-mpox-kit16-4820-frame-113.jpeg"
     },
     {
-      "titulo": "Acre tem menor percentual de médicos especialistas da região Norte, aponta pesquisa",
-      "imagem": "https://s2-g1.glbimg.com/7YWyqjfnQoF8F1AOoORe4ZylrMk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/x/VaPhSHQuOsMUwqKfvQWA/vitaly-gariev-8wyki3cezm8-unsplash.jpg"
+      "titulo": "Lobo-marinho-subantártico resgatado com hipotermia volta ao mar após 120 dias de reabilitação; VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/JL1giq7c34PK4wTmKN85PW5HV6s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/3/6yiU4nRV6DOYiA9jz9sg/foto-tradicional-4-.png"
     },
     {
-      "titulo": "Assista aos telejornais da TV Bahia",
-      "imagem": null
+      "titulo": "Homem morre durante ocorrência da PM no interior do Tocantins, diz SSP",
+      "imagem": "https://s2-g1.glbimg.com/CDpOTV7EmqfgnaUYeHKfwMsT8Y4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/6/z/1cTvB9RwGMtezokEMQfg/404593.jfif"
     },
     {
-      "titulo": "Assista ao Bom dia Sábado",
-      "imagem": null
+      "titulo": "Assista ao JAP1 deste sábado (19)",
+      "imagem": "https://s2-g1.glbimg.com/ACqrAhj-hXR-l4567FGaoP97xsY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/A/la6dWjQbi7A0YpKgSKUA/whatsapp-image-2026-12-19-at-12.09.09.jpeg"
     },
     {
-      "titulo": "Ex-primeira-dama de Bertioga é condenada a pagar R$ 70 mil e pensão vitalícia por atropelar ciclista",
-      "imagem": "https://s2-g1.glbimg.com/OgOMQlXTQ9uclnOed48ELCyQ_pU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/I/q/UfFLaUS6qOoKBRwbq0tQ/design-sem-nome-15-.jpg"
+      "titulo": "'Não é um dia de festa', diz vice ao assumir lugar de prefeito preso por assediar funcionária de hotel em SP",
+      "imagem": "https://s2-g1.glbimg.com/0dA_ydDAeI6Z7Sp1sEP61I5H0LY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/C/rqGqivSXWfoppEf6qcjA/design-sem-nome-2026-12-19t105842.973.jpg"
     },
     {
-      "titulo": "Saiba quem é o triatleta que desacelerou para concorrente cruzar linha de chegada com as filhas",
-      "imagem": "https://s2-g1.glbimg.com/ADVikhDeDdGCUMl-ECaI2rqXDZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/y/RChwKDTBSbAxaXXcJrdw/triatleta.jpg"
+      "titulo": "Entregador de 34 anos é morto a tiros em ramal no Segundo Distrito de Rio Branco",
+      "imagem": "https://s2-g1.glbimg.com/URdWdCdPbgO955npgYyNZxP83KY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/b/ibvnbDTWuqXA8dsoaAOg/nao-apagar-montagem-estadual-12-.png"
     },
     {
-      "titulo": "Motorista confunde passarela com estacionamento e desce escadaria de carro em Santos; VÍDEO",
-      "imagem": "https://s2-g1.glbimg.com/s_cHo0ramACCHbS7CDm7d0XnAZw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/P/TPKKBNRY2B7n9ac7XXJw/carro-escadaria.jpg"
+      "titulo": "Motociclista morre após colidir com vaca na MA-122, na Região Tocantina",
+      "imagem": "https://s2-g1.glbimg.com/VfLg6FWsrCyxJy71eIQcRUXwAn4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/B/WaRTt2QEC5kSs4QepSyA/montagens-1920-x-1080-px-.png"
     },
     {
-      "titulo": "Geneviève Bujold: morre atriz indicada ao Oscar por 'Ana dos Mil Dias', aos 84 anos",
-      "imagem": "https://s2-g1.glbimg.com/WyCFmXqIohPFDsDrB4nMerA1amE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/E/syGIokSdOlzXBTLp17XQ/captura-de-tela-2026-12-19-063142-1-1-.jpg"
+      "titulo": "Assista ao Link Vanguarda ao vivo no g1",
+      "imagem": "https://s2-g1.glbimg.com/-aKNpXu5tkH1IMbZNlTHrGL7GBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/9/m/0EIsytSK6hz2JpLJ2VsA/texto-do-seu-paragrafo-23-.png"
     },
     {
-      "titulo": "'Meu pedido foi voar': menino de 8 anos realiza sonho e embarca em primeira viagem de avião",
-      "imagem": "https://s2-g1.glbimg.com/SzN2oyC4527ZegEMuLc3gHQXLgs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/0/bUgnBuSBa091bSCnSatA/captura-de-tela-2026-12-18-214443.png"
+      "titulo": "Curso de medicina de faculdade no interior de SP tem nota mínima no Enamed pelo 2º ano consecutivo",
+      "imagem": "https://s2-g1.glbimg.com/pG7Yt62HE4p4MhmvO4SJ4hhilOY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/O/DtyvaWTAqu4uJ2BuKkaQ/formato-padrao-imagens-g1-10-.png"
     },
     {
-      "titulo": "Mulheres ganham 24,5% menos que homens e são maioria das vítimas de lesão corporal no Rio, aponta levantamento",
-      "imagem": "https://s2-g1.glbimg.com/lkZ3pskT0AztqRocVfcexHd53fc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/A/q/TH7QCySNSlMQcyVojpHA/globo-canal-5-4-frame-295831.jpeg"
+      "titulo": "Acidente entre carros deixa dois feridos na RJ-137, em Barra do Piraí",
+      "imagem": "https://s2-g1.glbimg.com/nNl7Y6djdHf4NuLbAv-mvLxZmO8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/p/AcnnSgRbafChuLBrgUpg/whatsapp-image-2026-12-19-at-11.54.56-1-1-.jpeg"
     },
     {
-      "titulo": "Concurso público em Balneário Camboriú tem 90 vagas e salários de R$ 6,4 mil; veja como participar",
-      "imagem": "https://s2-g1.glbimg.com/PF1sl4KSv49PBFFBVGw3s5lu9NE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/a/kmjGPjQp2i0nFQTP8IKg/guarda-municipal-bc.png"
+      "titulo": "Veja quem era cantora Fabi Oliveira, ex-The Voice que morreu após cirurgia, em Goiás",
+      "imagem": "https://s2-g1.glbimg.com/r_DdOCLFjHzLt4Kd3PgY9tNlvp0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/w/AyPFGUQGaCWXpYeUqtgQ/imagens-g1-51-.png"
     },
     {
-      "titulo": "R$ 9 milhões por ano: entenda projeto que busca criar 120 cargos comissionados na Câmara Municipal de Goiânia",
-      "imagem": "https://s2-g1.glbimg.com/n41Ppsq_ikz1TytS7RpG3FAn6I8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/W/m/9exCnwSAGVoykkgKK7iA/camara-municipal-de-goiania-oferece-vagas-imediatas-e-para-cadastro-reserva.png"
+      "titulo": "Apreensão de 15 aves em cativeiro termina com multa de R$ 9,7 mil no interior de SP",
+      "imagem": "https://s2-g1.glbimg.com/kR1_3xkagCDR58T9JmteTo9cgjs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/P/7VquQqTFK5jj90A5KBhg/tres-espacos-para-imagens-1-.png"
     },
     {
-      "titulo": "Fim de semana terá calor acima de 30°C e pancadas de chuva à tarde no Vale do Paraíba; confira a previsão",
-      "imagem": "https://s2-g1.glbimg.com/8cL4SAv-tWkK8I-Tbx4fRr-1UAQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/3/j/NkWGgYTpAUuu4IiUdu1g/9fb0ef5d-adaa-4cd0-930d-3ced58ab592c.jpg"
+      "titulo": "Governador Tarcísio de Freitas visita Alto Tietê e anuncia auxílio para famílias afetadas pelas chuvas",
+      "imagem": "https://s2-g1.glbimg.com/LpmcMvjBEAeIJ9N5P5IiVubkZAY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/i/15EjBaRqiPB6BOEn3wSw/vista-tarciso.jpeg"
     },
     {
-      "titulo": "Veja o roteiro gastronômico dos premiados do Rio de Janeiro em 2026",
-      "imagem": "https://s2-g1.glbimg.com/cC6iTRTh-zmlIt0FyJitMIId0vY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/7/6ASnpXTCuPAZcjQydFhg/whatsapp-image-2026-11-05-at-12.15.20.jpeg"
+      "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+      "imagem": "https://s2-g1.glbimg.com/EJD7hFZUrl9NF3YO01V9AxtC9Gk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/R/zPnn4XS4i88fEsQ3eZGg/g1-62-.jpg"
     },
     {
-      "titulo": "De ex-nadador a campeão mundial de resgate: veja quem é o bombeiro goiano que conquistou oito medalhas de ouro na África do Sul",
-      "imagem": "https://s2-g1.glbimg.com/G-RBqjpOX4VXQZqXSIjGIlGZuAk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/z/vp8n8TTLKAPHpeGOz8AA/co.jpg"
-    },
-    {
-      "titulo": "Ramagem ficou 'igual pinto no lixo' ao fugir para os EUA por Roraima, cita trecho de denúncia ao STF",
-      "imagem": "https://s2-g1.glbimg.com/dsPeLvT-XHH67BYNm3XOp80-eLw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/b/2YdbIbT7WVcexVzTNTMA/ramagem-1-.jpg"
-    },
-    {
-      "titulo": "Robô interativa conquista crianças com falas carinhosas e brincadeiras educativas em Apae de MG",
-      "imagem": "https://s2-g1.glbimg.com/5yV4ZNepqzk8ekFFhxdmw5nRbw4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/K/nL744uTpiZB9OIT0nRGg/design-sem-nome-4-.png"
-    },
-    {
-      "titulo": "Sertanejo e funk dominam o Spotify em Divinópolis; veja os artistas e as músicas mais ouvidos em 2026",
-      "imagem": "https://s2-g1.glbimg.com/lSpOmQ5i4qc0zVINigRWapnhm54=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/n/9qIlr5RhuaZSYnRBBC9A/sem-nome-1600-x-900-px-.png"
-    },
-    {
-      "titulo": "Via Metropolitana terá bloqueios nos dois sentidos neste fim de semana para obras de viaduto",
-      "imagem": "https://s2-g1.glbimg.com/ht3ETTXtgDIQDEORawI9iuDoB7Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/2/t/n3KfaaRtWBzNE3dw3a3w/a1.jpg"
-    },
-    {
-      "titulo": "Candidato é flagrado colando em prova da CNH e parte para cima de policial em MG",
-      "imagem": "https://s2-g1.glbimg.com/YeX8y6qB2WFHqgCGV618alaJg70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/8/qf3rsOTuysaRgeAEvlEQ/design-sem-nome-9-.png"
-    },
-    {
-      "titulo": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-      "imagem": "https://s2-g1.glbimg.com/S9UJJ4Ofay9tW9Qv2vqwaWyc_9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/N5lDtbRpmxCHOC98YBBw/foto-01-materia-sorteio-de-natal.png"
-    },
-    {
-      "titulo": "São Caetano teve 618 mortes a mais do que nascimentos em 2025 e lidera ranking entre cidades com mais de 100 mil habitantes no país",
-      "imagem": "https://s2-g1.glbimg.com/9tu9UBjCKzwbZAeWXB8vIqr_2hU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/m/V/l8NbweRlCMrB1dHC02KQ/saocaetano.jpg"
-    },
-    {
-      "titulo": "Piscinão de R$ 145 milhões no entorno do estádio do Morumbi registra alagamento antes de ser inaugurado",
-      "imagem": "https://s2-g1.glbimg.com/uliSp2aypF8siKYxe__HzaObWDM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/s/9bT5gcSaS8AAEVD7HvYw/piscinao-morumbi.jpg"
-    },
-    {
-      "titulo": "Em três estados do Norte, mais da metade das cidades tem a pior seca de primavera em quase 30 anos; veja a situação onde você mora",
-      "imagem": "https://s2-g1.glbimg.com/nznHmM1GK0UeLxnJKu8cUP5ZCpg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/Q/rBHZoXQGiidzVjBqx9zQ/seca-rio-branc.jpg"
+      "titulo": "Homem é preso suspeito de matar companheira a facadas em Atibaia, SP",
+      "imagem": "https://s2-g1.glbimg.com/VWPj7EphX1VUM9HPov0ybaFNftA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/2/lNAvp0SUmwuICY8uvOOA/design-sem-nome-5-.png"
     }
   ],
-  "atualizadoEm": "2026-12-19T10:44:58.723Z"
+  "atualizadoEm": "2026-12-19T15:37:02.249Z"
 }
