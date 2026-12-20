@@ -1,6 +1,10 @@
 {
   "noticias": [
     {
+      "titulo": "Fundador e ex-presidente da Embrapa, economista Eliseu Alves morre aos 95 anos",
+      "imagem": null
+    },
+    {
       "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
       "imagem": null
     },
@@ -115,11 +119,7 @@
     {
       "titulo": "Mega da Virada 2026 será sorteada em 1º de janeiro de 2027; entenda",
       "imagem": null
-    },
-    {
-      "titulo": "AGU processa Meta e TikTok por anúncios de bets após proibição e cobra R$ 3,1 milhões",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-20T01:16:39.004Z"
+  "atualizadoEm": "2026-12-20T06:50:41.998Z"
 }
