@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Morre Frankie Valli, vocalista do grupo The Four Seasons, aos 92 anos",
+      "imagem": null
+    },
+    {
+      "titulo": "OpenAI interrompe teste após agentes de IA criarem mundo virtual para casamento",
+      "imagem": null
+    },
+    {
+      "titulo": "Prefeita de Aracaju diz que seu carro foi alvo de tiros; não houve feridos",
+      "imagem": null
+    },
+    {
+      "titulo": "Especialista vê Inter em cenário grave e projeta bom futuro para o Vasco",
+      "imagem": null
+    },
+    {
+      "titulo": "Atlético-MG e Cruzeiro são os clubes mais valiosos fora do eixo Rio-SP",
+      "imagem": null
+    },
+    {
+      "titulo": "Idosa de 76 anos escapa de desabamento de muro em Goiânia; veja vídeo",
+      "imagem": null
+    },
+    {
       "titulo": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
       "imagem": null
     },
@@ -95,31 +119,7 @@
     {
       "titulo": "Rio tem mais de 100 celulares furtados por dia; capital concentra 78% dos casos",
       "imagem": null
-    },
-    {
-      "titulo": "PM de São Paulo mata esposa a tiros na Baixada Fluminense",
-      "imagem": null
-    },
-    {
-      "titulo": "Embrapa homenageia seu fundador, Eliseu Alves: “ajudou a construir o futuro da agricultura brasileira”",
-      "imagem": null
-    },
-    {
-      "titulo": "Exportações americanas de madeira, papel e celulose para a UE terão impacto de US$ 3,4 bi com nova regra de antidesmatamento",
-      "imagem": null
-    },
-    {
-      "titulo": "Voto secreto pode beneficiar Alcolumbre em eleição no Senado; entenda",
-      "imagem": null
-    },
-    {
-      "titulo": "Planalto anuncia lista de artistas que se apresentarão na posse de Lula; saiba quais",
-      "imagem": null
-    },
-    {
-      "titulo": "Brasileiro do Mamelodi passa por cirurgia de emergência após lesão na cabeça",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-21T00:08:14.856Z"
+  "atualizadoEm": "2026-12-21T05:36:01.656Z"
 }
