@@ -1,6 +1,78 @@
 {
   "noticias": [
     {
+      "titulo": "Embrapa e startup Fine Instrument Technology desenvolvem tecnologia que analisa água no solo em menos de duas horas",
+      "imagem": null
+    },
+    {
+      "titulo": "Final da MLS cresce 5% em audiência e alcança maior público na TV em quatro anos",
+      "imagem": null
+    },
+    {
+      "titulo": "NBA anuncia nova franquia em Las Vegas e liga chega a 31 times",
+      "imagem": null
+    },
+    {
+      "titulo": "Lenda da NBA relembra duelo com Oscar Schmidt e o compara a astro dos Lakers",
+      "imagem": null
+    },
+    {
+      "titulo": "Câncer de mama: da mastectomia radical à possibilidade de não operar",
+      "imagem": null
+    },
+    {
+      "titulo": "Em meio a polêmica e &#8220;abraço&#8221; em Endrick, José Mourinho abriu novos negócios e inspirou era digital de treinadores",
+      "imagem": null
+    },
+    {
+      "titulo": "Produção de peru cresce em 2026 e setor projeta movimentar R$ 1,4 bilhão no Natal",
+      "imagem": null
+    },
+    {
+      "titulo": "Nomes cotados para a Fazenda são teste de autonomia de Trabuco diante de Lula e do PT, dizem especialistas",
+      "imagem": null
+    },
+    {
+      "titulo": "Seres humanos são os principais riscos para ataques hackers com IA",
+      "imagem": null
+    },
+    {
+      "titulo": "Morte de Clint Eastwood, aos 96 anos, provoca comoção em Hollywood",
+      "imagem": null
+    },
+    {
+      "titulo": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica",
+      "imagem": null
+    },
+    {
+      "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+      "imagem": null
+    },
+    {
+      "titulo": "Água volta a subir no Jardim Pantanal, bairro já afetado por alagamentos; veja previsão para São Paulo",
+      "imagem": null
+    },
+    {
+      "titulo": "Deputado apresenta projetos para incluir diesel coprocessado e biocombustível na navegação marítima",
+      "imagem": null
+    },
+    {
+      "titulo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa",
+      "imagem": null
+    },
+    {
+      "titulo": "CLDF analisa hoje (23) projeto que autoriza criação de estatal para socorrer o BRB",
+      "imagem": null
+    },
+    {
+      "titulo": "Lula aguarda Republicanos, de Tarcísio, para fechar mapa do centrão na Esplanada",
+      "imagem": null
+    },
+    {
+      "titulo": "Morre Clint Eastwood: os filmes que marcaram a trajetória do astro em Hollywood",
+      "imagem": null
+    },
+    {
       "titulo": "Clint Eastwood, lendário ator e diretor, morre aos 96 anos",
       "imagem": null
     },
@@ -47,79 +119,7 @@
     {
       "titulo": "CNH do Brasil reduz em R$ 8,2 bi gastos de motoristas no primeiro ano de novas regras",
       "imagem": null
-    },
-    {
-      "titulo": "Vini Jr. quebra silêncio e admite: &#8220;Meu maior sonho é voltar para o Flamengo&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Moagem de cana no Norte e Nordeste alcança 46% do previsto na safra 2026/27",
-      "imagem": null
-    },
-    {
-      "titulo": "Aliados de Flávio questionam operação da PF contra senador e criticam &#8220;seletividade na aplicação da lei&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Considerado como &#8220;invasor perfeito&#8221;, esse minúsculo besouro infestou todos os continentes, exceto a Antártida, e se tornou uma grande ameaça mundial",
-      "imagem": null
-    },
-    {
-      "titulo": "PT confirma Rubens Pereira Jr. como líder do partido na Câmara a partir de fevereiro de 2027",
-      "imagem": null
-    },
-    {
-      "titulo": "Marcinho VP e Doca são denunciados por coordenar homicídios de rivais na zona Oeste do Rio",
-      "imagem": null
-    },
-    {
-      "titulo": "Soja, milho e trigo caem em Chicago enquanto operadores aguardam relatório de inflação dos EUA",
-      "imagem": null
-    },
-    {
-      "titulo": "Nike cogita romper contrato vitalício com LeBron James por investimento rival",
-      "imagem": null
-    },
-    {
-      "titulo": "Novo site do Inter amplia integração com Super App e IA",
-      "imagem": null
-    },
-    {
-      "titulo": "Santos resiste a comprar Gabigol, e Cruzeiro define posição antes de reunião",
-      "imagem": null
-    },
-    {
-      "titulo": "Cacau atinge a maior cotação em 3 meses e meio em Londres por problemas na safra",
-      "imagem": null
-    },
-    {
-      "titulo": "O que é endosso no seguro auto e quando é preciso avisar a seguradora?",
-      "imagem": null
-    },
-    {
-      "titulo": "Após recorde de calor, chuva forte provoca alagamentos em São Paulo e no Grande ABC",
-      "imagem": null
-    },
-    {
-      "titulo": "Policiais do Bope viram réus por interferir em câmeras corporais durante megaoperação Contenção no Rio",
-      "imagem": null
-    },
-    {
-      "titulo": "São Paulo bate recorde e registra maior temperatura do ano com 35,5 graus, antes do início de onda intensa de calor",
-      "imagem": null
-    },
-    {
-      "titulo": "Corinthians paga transfer bans, mas burocracia atrasa baixa dos processos na Fifa",
-      "imagem": null
-    },
-    {
-      "titulo": "ABPA lança campanha de Natal para incentivar consumo de frango, carne suína e ovos",
-      "imagem": null
-    },
-    {
-      "titulo": "Professor explica votação no STF e compara guerra de liminares a &#8220;descarrilamento&#8221; do processo legal",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-23T02:41:57.312Z"
+  "atualizadoEm": "2026-12-23T09:07:39.898Z"
 }
