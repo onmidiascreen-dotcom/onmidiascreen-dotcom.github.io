@@ -76,7 +76,8 @@
       "rodape": "",
       "cor": "azul",
       "predios": [
-        "infinity"
+        "infinity",
+        "casa"
       ],
       "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1787665803/nwziwgauhodczrf5cafk.mp4"
     },
@@ -88,7 +89,8 @@
       "rodape": "",
       "cor": "azul",
       "predios": [
-        "infinity"
+        "infinity",
+        "casa"
       ],
       "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1787748449/zpekv5bhh18pwj6lj7oh.mp4"
     },
@@ -99,7 +101,10 @@
       "texto": "",
       "rodape": "",
       "cor": "azul",
-      "predios": [],
+      "predios": [
+        "infinity",
+        "casa"
+      ],
       "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1798042574/scdijqctolezurw9u6hb.mp4"
     },
     {
@@ -109,7 +114,10 @@
       "texto": "",
       "rodape": "",
       "cor": "azul",
-      "predios": [],
+      "predios": [
+        "infinity",
+        "casa"
+      ],
       "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1798044381/uc3ardqxjscd6apjsd0w.mp4"
     }
   ]
