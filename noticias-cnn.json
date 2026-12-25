@@ -1,6 +1,78 @@
 {
   "noticias": [
     {
+      "titulo": "Deslizamento atinge casa em SP e deixa duas pessoas feridas",
+      "imagem": null
+    },
+    {
+      "titulo": "Lula cita aumento nas vagas de trabalho e projeta desafio de &#8220;melhorar a qualidade do emprego&#8221;",
+      "imagem": null
+    },
+    {
+      "titulo": "Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
+      "imagem": null
+    },
+    {
+      "titulo": "Em pronunciamento, Lula admite custo de vida &#8220;alto&#8221; e reconhece desafios na segurança, saúde e qualidade do emprego",
+      "imagem": null
+    },
+    {
+      "titulo": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "imagem": null
+    },
+    {
+      "titulo": "As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
+      "imagem": null
+    },
+    {
+      "titulo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo",
+      "imagem": null
+    },
+    {
+      "titulo": "Dançarina sofre convulsão durante apresentação de Natal em jogo da NBA",
+      "imagem": null
+    },
+    {
+      "titulo": "&#8220;Sem dancinha&#8221;: Jair Ventura revela pedido inusitado de Abel Braga no Inter",
+      "imagem": null
+    },
+    {
+      "titulo": "Lindbergh Farias e Lucas Pavanato serão vizinhos de porta na Câmara em 2027",
+      "imagem": null
+    },
+    {
+      "titulo": "Trabalhadores terceirizados da BYD que protestaram na Bahia retornam à China após rescisão de contratos",
+      "imagem": null
+    },
+    {
+      "titulo": "Custo de vida em São Paulo sobe 5,11% em 12 meses, diz FecomercioSP",
+      "imagem": null
+    },
+    {
+      "titulo": "Jornal inglês elege 100 melhores jogadoras de 2026, e Marta fica de fora; veja ranking",
+      "imagem": null
+    },
+    {
+      "titulo": "Papai Noel passa mal de calor durante evento de Natal em SC, recebe ajuda de visitantes e precisa de cadeira de rodas",
+      "imagem": null
+    },
+    {
+      "titulo": "Presidente do TRF-1 manda soltar ex-assessor do STJ denunciado por venda de decisões",
+      "imagem": null
+    },
+    {
+      "titulo": "Carlos Miguel faz campanha para Yuri Alberto jogar no Palmeiras: &#8220;Muro está baixo&#8221;",
+      "imagem": null
+    },
+    {
+      "titulo": "&#8220;Abuse dos líquidos&#8221;: médico dá dicas para enfrentar calor durante a ceia de Natal",
+      "imagem": null
+    },
+    {
+      "titulo": "Trump diz que assinará lei que restringe exportação de chips avançados de IA",
+      "imagem": null
+    },
+    {
       "titulo": "Moraes reduz pena de homem que fez vídeos e sentou em sua cadeira no STF durante o 8/1",
       "imagem": null
     },
@@ -47,79 +119,7 @@
     {
       "titulo": "À frente de nova pasta, Miriam Belchior promete trabalhar por país mais &#8220;desenvolvido, soberano e justo&#8221;",
       "imagem": null
-    },
-    {
-      "titulo": "Em alerta para o nível de Calor 5, Rio de Janeiro tem previsão de 40ºC e sensação térmica de 44ºC no Natal",
-      "imagem": null
-    },
-    {
-      "titulo": "Novo recorde de calor: São Paulo registra 36,9°C na estação de Interlagos na véspera de Natal",
-      "imagem": null
-    },
-    {
-      "titulo": "Diretor da Anvisa descumpre medida protetiva por violência doméstica contra antiga parceira",
-      "imagem": null
-    },
-    {
-      "titulo": "Natal no Aeroporto de Guarulhos começa com cancelamentos, overbooking e revolta de passageiros",
-      "imagem": null
-    },
-    {
-      "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
-      "imagem": null
-    },
-    {
-      "titulo": "Gabriel Medina é recebido com festa em Maresias após tetra no surfe: “O campeão voltou”",
-      "imagem": null
-    },
-    {
-      "titulo": "Cesta de Natal fica próximo da estabilidade e sobe 0,25% em 2026, aponta Fipe",
-      "imagem": null
-    },
-    {
-      "titulo": "Ministéria da Agricultura conclui erradicação da doença de Newcastle em Santa Catarina",
-      "imagem": null
-    },
-    {
-      "titulo": "Reforço do Grêmio posta foto de Natal com roupa vermelha e torcedores reclamam: &#8220;Começou errado&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Eleições e fim da escala 6&#215;1 pesaram para adiar reforma tributária, avalia Appy",
-      "imagem": null
-    },
-    {
-      "titulo": "Após insatisfação com prazos, votação do plano diretor de Nova Lima fica para a última semana do ano",
-      "imagem": null
-    },
-    {
-      "titulo": "Landim explica por que Gabigol saiu do Flamengo para Cruzeiro: &#8220;Vinha de dois anos de desempenho ruim&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Richarlison se despede do Tottenham: &#8220;Serei sempre grato&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Escolhido para o MME, Rui Costa diz que gestão terá &#8220;trabalho e compromisso com o Brasil&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;Agenda de democratização do Estado será grande desafio&#8221;, diz Boulos sobre permanência na Secretaria-Geral da Presidência",
-      "imagem": null
-    },
-    {
-      "titulo": "Plataforma P-79 alcança topo de produção com 180 mil barris por dia",
-      "imagem": null
-    },
-    {
-      "titulo": "Samuel Xavier pede para sair do Fluminense; Botafogo avança",
-      "imagem": null
-    },
-    {
-      "titulo": "Viagem de fim de ano: saiba o que fazer em casos de atrasos, cancelamentos ou bagagem extraviada",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-24T20:53:32.538Z"
+  "atualizadoEm": "2026-12-25T01:01:42.889Z"
 }
