@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "titulo": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
+      "imagem": null
+    },
+    {
+      "titulo": "Wembanyama brilha no último quarto, e Spurs vence Knicks em revanche das finais da NBA",
+      "imagem": null
+    },
+    {
+      "titulo": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível?",
+      "imagem": null
+    },
+    {
+      "titulo": "Horas após bater recorde de calor, São Paulo registra chuva de granizo com pedras de até 3 cm",
+      "imagem": null
+    },
+    {
       "titulo": "À medida que o planeta bate recordes de temperatura, o que a ciência climática nos diz sobre 2026?",
       "imagem": null
     },
@@ -103,23 +119,7 @@
     {
       "titulo": "Com pouco espaço, zagueiro do Fluminense recebe sondagens e pode deixar o clube",
       "imagem": null
-    },
-    {
-      "titulo": "Vasco prioriza zagueiro titular e mapeia mercado em busca de reforços",
-      "imagem": null
-    },
-    {
-      "titulo": "Polícia descobre dinheiro de Deolane para loja de blindados de esquema de &#8216;Fuminho&#8217; do PCC",
-      "imagem": null
-    },
-    {
-      "titulo": "El Niño: Defesa Civil orienta como se proteger do calor e dos temporais no verão; veja a previsão para cada região",
-      "imagem": null
-    },
-    {
-      "titulo": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-25T20:34:03.703Z"
+  "atualizadoEm": "2026-12-26T00:34:23.469Z"
 }
