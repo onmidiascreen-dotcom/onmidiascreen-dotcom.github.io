@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "titulo": "Plataforma do terminal São Matheus segue interditada após incêndio causado por queda de balão; veja vídeo",
+      "imagem": null
+    },
+    {
+      "titulo": "Rosewood diz à CNN que mercado de luxo no Brasil ainda tem espaço para crescer",
+      "imagem": null
+    },
+    {
+      "titulo": "Líder da Premier League, Arsenal cede empate ao Crystal Palace; Manchester United consolida lugar fora do Z3",
+      "imagem": null
+    },
+    {
+      "titulo": "Tempestades colocam sob alerta estados do Sul na última semana do ano",
+      "imagem": null
+    },
+    {
+      "titulo": "Brasil chega à última semana de 2026 com calor até 7°C acima da média e alerta vermelho em 10 estados",
+      "imagem": null
+    },
+    {
       "titulo": "Justiça nega pedido do Novo para barrar uso de dinheiro público em festival da posse de Lula",
       "imagem": null
     },
@@ -65,6 +85,10 @@
       "imagem": null
     },
     {
+      "titulo": "China conclui investigações sobre barreiras comerciais dos EUA, mas não divulga conclusões",
+      "imagem": null
+    },
+    {
       "titulo": "Assistência 24 horas na viagem: como acionar e o que o seguro cobre",
       "imagem": null
     },
@@ -95,31 +119,7 @@
     {
       "titulo": "Polícia identifica todos os idosos mortos após casa de repouso pegar fogo em SC",
       "imagem": null
-    },
-    {
-      "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
-      "imagem": null
-    },
-    {
-      "titulo": "Depois da forte onda de calor chuvas em janeiro trazem alívio para produtores de grãos do Centro-Oeste",
-      "imagem": null
-    },
-    {
-      "titulo": "Janeiro com planejamento: como organizar contas e comprar seu apartamento",
-      "imagem": null
-    },
-    {
-      "titulo": "Prefeitura decreta emergência em área de incêndio com 14 mortos em casa de repouso em SC",
-      "imagem": null
-    },
-    {
-      "titulo": "SP: jovens são encontrados mortos após se afogarem em barragem em Cubatão; abastecimento de água foi afetado",
-      "imagem": null
-    },
-    {
-      "titulo": "Vídeo: Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-27T19:55:34.405Z"
+  "atualizadoEm": "2026-12-27T23:28:05.681Z"
 }
