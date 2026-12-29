@@ -1,6 +1,102 @@
 {
   "noticias": [
     {
+      "titulo": "Gilmar dá 15 dias para Tribunal de Contas do DF explicar pagamento de penduricalhos",
+      "imagem": null
+    },
+    {
+      "titulo": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
+      "imagem": null
+    },
+    {
+      "titulo": "Brasil tem desemprego de 5,0% no trimestre até novembro, menor taxa da série histórica",
+      "imagem": null
+    },
+    {
+      "titulo": "Como a atuação da MRV amplia oportunidades para o corretor",
+      "imagem": null
+    },
+    {
+      "titulo": "Limpar, higienizar ou desinfetar? Entenda quando cada cuidado entra",
+      "imagem": null
+    },
+    {
+      "titulo": "Protesto por morte de adolescente tem barricadas em chamas e interdita vias na Cidade de Deus, no RJ",
+      "imagem": null
+    },
+    {
+      "titulo": "Falha de bateria: a assistência do seguro faz socorro no local?",
+      "imagem": null
+    },
+    {
+      "titulo": "Vídeo: homem &#8220;descola&#8221; de toboágua de 41 metros durante descida no Ceará; física explica incidente",
+      "imagem": null
+    },
+    {
+      "titulo": "China compra grandes volumes de soja dos EUA e se aproxima da meta de aquisição de 25 milhões de toneladas",
+      "imagem": null
+    },
+    {
+      "titulo": "Podemos e PCdoB protagonizam última disputa por Esplanada do Lula 4",
+      "imagem": null
+    },
+    {
+      "titulo": "Moradores da Grande BH relatam falta de água durante onda de calor",
+      "imagem": null
+    },
+    {
+      "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
+      "imagem": null
+    },
+    {
+      "titulo": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba",
+      "imagem": null
+    },
+    {
+      "titulo": "Estudo do FMI vê minerais críticos mais vulneráveis a choques geopolíticos do que petróleo e gás",
+      "imagem": null
+    },
+    {
+      "titulo": "BNDES aprova financiamento de R$ 140 milhões para obras de saneamento em Pomerode (SC)",
+      "imagem": null
+    },
+    {
+      "titulo": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG",
+      "imagem": null
+    },
+    {
+      "titulo": "Indústrias Colombo recebe aprovação de R$ 40,4 milhões do BNDES para desenvolver novas tecnologias agrícolas",
+      "imagem": null
+    },
+    {
+      "titulo": "Tecnologia para proteger café do calor ganha espaço diante do risco de El Niño",
+      "imagem": null
+    },
+    {
+      "titulo": "Vai para o litoral nas férias? Veja a importância de checar a balneabilidade das praias",
+      "imagem": null
+    },
+    {
+      "titulo": "Produtores de alho projetam nova redução da área plantada em 2027 se medidas comerciais não entrarem em vigor",
+      "imagem": null
+    },
+    {
+      "titulo": "Juros apertam caixa e reforçam cenário de risco ao varejo em 2027; analistas alertam para recuperações e fechamento de operações",
+      "imagem": null
+    },
+    {
+      "titulo": "Novo &#8216;simulador de disparos&#8217; deve reforçar perícia no Paraná; equipamento ajuda a identificar arma usada em crimes",
+      "imagem": null
+    },
+    {
+      "titulo": "Antes dos dinossauros dominarem a Terra, predador de dentes afiados já caçava à noite há 236 milhões de anos",
+      "imagem": null
+    },
+    {
+      "titulo": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
+      "imagem": null
+    },
+    {
       "titulo": "Onda de calor causa apagão no Rio e deixa mais de 35 mil imóveis sem energia; fenômeno eleva alerta da cidade ao nível máximo",
       "imagem": null
     },
@@ -23,103 +119,7 @@
     {
       "titulo": "Atlético-MG se pronuncia sobre situações de Dudu e Scarpa, ausências em reapresentação",
       "imagem": null
-    },
-    {
-      "titulo": "PM resgata família e animal de estimação ilhados em alagamento em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "Série de Harry Potter bate recorde global com quase 50 milhões de espectadores em três dias",
-      "imagem": null
-    },
-    {
-      "titulo": "Incêndio em prédio provocado por bicicleta elétrica deixa casal e três filhos feridos em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "Quase 70 mortes são registradas nas rodovias federais durante o Natal; mais de 900 pessoas ficaram feridas",
-      "imagem": null
-    },
-    {
-      "titulo": "Cruzeiro propõe obrigação de compra ao Santos e pode receber &#8220;bolada&#8221; por Gabigol",
-      "imagem": null
-    },
-    {
-      "titulo": "Foro de SP e deputados articulam ações de apoio a Cuba",
-      "imagem": null
-    },
-    {
-      "titulo": "Conselho da Totvs aprova R$ 300 mi em contratação de crédito com BNDES",
-      "imagem": null
-    },
-    {
-      "titulo": "Falhas no fornecimento de energia matam 240 mil tilápias no Oeste do Paraná",
-      "imagem": null
-    },
-    {
-      "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi uma &#8220;tentativa de assassinato de uma nação&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Tecon Suape: momento de testar o mercado",
-      "imagem": null
-    },
-    {
-      "titulo": "Juro médio do rotativo do cartão de crédito sobe a 452,4% ao ano em novembro, mostra BC",
-      "imagem": null
-    },
-    {
-      "titulo": "Morre Ana Gabriela Amato, esposa do atacante Julián Quiñones, da Seleção Mexicana",
-      "imagem": null
-    },
-    {
-      "titulo": "EUA têm déficit comercial recorde com alta das importações impulsionadas pela IA",
-      "imagem": null
-    },
-    {
-      "titulo": "Brasil, México e Canadá se unem em apelo por moderação e uso da diplomacia após ataques dos EUA a Cuba",
-      "imagem": null
-    },
-    {
-      "titulo": "Lula diz que ataques dos EUA contra Cuba são &#8220;inaceitáveis&#8221; e defende reunião do Conselho de Segurança da ONU",
-      "imagem": null
-    },
-    {
-      "titulo": "Após ataques dos EUA, Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
-      "imagem": null
-    },
-    {
-      "titulo": "Inadimplência rural dispara ao maior nível da história e chega a 10% em novembro",
-      "imagem": null
-    },
-    {
-      "titulo": "Taxas dos DIs variam pouco em dia de liquidez reduzida e foco no exterior",
-      "imagem": null
-    },
-    {
-      "titulo": "Tesouro piora projeções: Dívida pública deve atingir pico de 92,1% do PIB e passará a cair após 2031",
-      "imagem": null
-    },
-    {
-      "titulo": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
-      "imagem": null
-    },
-    {
-      "titulo": "Grãos recuam em Chicago com tensões comerciais e geopolíticas no radar",
-      "imagem": null
-    },
-    {
-      "titulo": "Alerj promulga lei que permite a mulheres portar armas de choque e spray de pimenta no RJ",
-      "imagem": null
-    },
-    {
-      "titulo": "Nasdaq e S&#038;P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco",
-      "imagem": null
-    },
-    {
-      "titulo": "Corinthians reformula comissão técnica e quadro de funcionários; veja mudanças",
-      "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-29T04:00:32.919Z"
+  "atualizadoEm": "2026-12-29T12:29:37.556Z"
 }
