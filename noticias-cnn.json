@@ -1,125 +1,125 @@
 {
   "noticias": [
     {
+      "titulo": "Onda de calor causa apagão no Rio e deixa mais de 35 mil imóveis sem energia; fenômeno eleva alerta da cidade ao nível máximo",
+      "imagem": null
+    },
+    {
+      "titulo": "Após incêndio que matou dois bombeiros, outros focos são registrados no Rio de Janeiro",
+      "imagem": null
+    },
+    {
+      "titulo": "Cerca de 3% dos detentos descumprem regras da &#8220;saidinha&#8221; de fim de ano em SP",
+      "imagem": null
+    },
+    {
+      "titulo": "Investidores em ETFs somam 1 milhão de pessoas, segundo B3",
+      "imagem": null
+    },
+    {
+      "titulo": "Bitcoin caiu cerca de 55% em relação ao pico registrado em 2026",
+      "imagem": null
+    },
+    {
+      "titulo": "Atlético-MG se pronuncia sobre situações de Dudu e Scarpa, ausências em reapresentação",
+      "imagem": null
+    },
+    {
+      "titulo": "PM resgata família e animal de estimação ilhados em alagamento em SP",
+      "imagem": null
+    },
+    {
+      "titulo": "Série de Harry Potter bate recorde global com quase 50 milhões de espectadores em três dias",
+      "imagem": null
+    },
+    {
+      "titulo": "Incêndio em prédio provocado por bicicleta elétrica deixa casal e três filhos feridos em SP",
+      "imagem": null
+    },
+    {
+      "titulo": "Quase 70 mortes são registradas nas rodovias federais durante o Natal; mais de 900 pessoas ficaram feridas",
+      "imagem": null
+    },
+    {
+      "titulo": "Cruzeiro propõe obrigação de compra ao Santos e pode receber &#8220;bolada&#8221; por Gabigol",
+      "imagem": null
+    },
+    {
+      "titulo": "Foro de SP e deputados articulam ações de apoio a Cuba",
+      "imagem": null
+    },
+    {
+      "titulo": "Conselho da Totvs aprova R$ 300 mi em contratação de crédito com BNDES",
+      "imagem": null
+    },
+    {
+      "titulo": "Falhas no fornecimento de energia matam 240 mil tilápias no Oeste do Paraná",
+      "imagem": null
+    },
+    {
+      "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi uma &#8220;tentativa de assassinato de uma nação&#8221;",
+      "imagem": null
+    },
+    {
+      "titulo": "Tecon Suape: momento de testar o mercado",
+      "imagem": null
+    },
+    {
+      "titulo": "Juro médio do rotativo do cartão de crédito sobe a 452,4% ao ano em novembro, mostra BC",
+      "imagem": null
+    },
+    {
+      "titulo": "Morre Ana Gabriela Amato, esposa do atacante Julián Quiñones, da Seleção Mexicana",
+      "imagem": null
+    },
+    {
+      "titulo": "EUA têm déficit comercial recorde com alta das importações impulsionadas pela IA",
+      "imagem": null
+    },
+    {
+      "titulo": "Brasil, México e Canadá se unem em apelo por moderação e uso da diplomacia após ataques dos EUA a Cuba",
+      "imagem": null
+    },
+    {
+      "titulo": "Lula diz que ataques dos EUA contra Cuba são &#8220;inaceitáveis&#8221; e defende reunião do Conselho de Segurança da ONU",
+      "imagem": null
+    },
+    {
+      "titulo": "Após ataques dos EUA, Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
+      "imagem": null
+    },
+    {
+      "titulo": "Inadimplência rural dispara ao maior nível da história e chega a 10% em novembro",
+      "imagem": null
+    },
+    {
+      "titulo": "Taxas dos DIs variam pouco em dia de liquidez reduzida e foco no exterior",
+      "imagem": null
+    },
+    {
+      "titulo": "Tesouro piora projeções: Dívida pública deve atingir pico de 92,1% do PIB e passará a cair após 2031",
+      "imagem": null
+    },
+    {
+      "titulo": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
+      "imagem": null
+    },
+    {
+      "titulo": "Grãos recuam em Chicago com tensões comerciais e geopolíticas no radar",
+      "imagem": null
+    },
+    {
+      "titulo": "Alerj promulga lei que permite a mulheres portar armas de choque e spray de pimenta no RJ",
+      "imagem": null
+    },
+    {
+      "titulo": "Nasdaq e S&#038;P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco",
+      "imagem": null
+    },
+    {
       "titulo": "Corinthians reformula comissão técnica e quadro de funcionários; veja mudanças",
-      "imagem": null
-    },
-    {
-      "titulo": "Operação prende cinco suspeitos de esquema que movimentou cerca de R$ 200 milhões do tráfico em SP",
-      "imagem": null
-    },
-    {
-      "titulo": "Companhia aérea que conecta Brasil a Cuba cancela todos os voos para ilha após restrições dos EUA",
-      "imagem": null
-    },
-    {
-      "titulo": "BC abre concurso com 150 vagas e salários de até R$ 20 mil em Brasília, SP e RJ",
-      "imagem": null
-    },
-    {
-      "titulo": "Ministério da Agricultura estende até 2029 prazo para adequação de granjas de reprodução suína",
-      "imagem": null
-    },
-    {
-      "titulo": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
-      "imagem": null
-    },
-    {
-      "titulo": "Dias de calor extremo no Brasil passam de 7 para 52 por ano, aponta estudo",
-      "imagem": null
-    },
-    {
-      "titulo": "Lula pretende mandar carta ao Conselho da ONU sobre ataques dos EUA a Cuba",
-      "imagem": null
-    },
-    {
-      "titulo": "E-15: maior mistura de etanol na gasolina dos EUA deve ajudar exportações do Brasil",
-      "imagem": null
-    },
-    {
-      "titulo": "Pix terá novas regras para empréstimos, boletos e contas-salário; veja mudanças",
-      "imagem": null
-    },
-    {
-      "titulo": "MRV Start: como funciona o treinamento de quem está começando como corretor",
-      "imagem": null
-    },
-    {
-      "titulo": "Vinci Highways vê ambiente favorável para investimentos e avalia novas oportunidades no Brasil",
-      "imagem": null
-    },
-    {
-      "titulo": "São Silvestre atende a pedidos e antecipa largadas por conta do calor extremo; veja horários",
-      "imagem": null
-    },
-    {
-      "titulo": "Globe Soccer Awards 2026: Mbappé vence prêmio de melhor do mundo, e CR7 é homenageado",
-      "imagem": null
-    },
-    {
-      "titulo": "Fachin propõe alteração no regimento do STF para impedir &#8220;guerra de liminares&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Ministério da Agricultura fixa preços mínimos da uva industrial para 2027",
-      "imagem": null
-    },
-    {
-      "titulo": "Equipe econômica de Trabuco: O que pensam nomes escolhidos para compor a Fazenda",
-      "imagem": null
-    },
-    {
-      "titulo": "São Paulo apresenta ações de segurança no CNN Talks",
-      "imagem": null
-    },
-    {
-      "titulo": "Réveillon 2027: Aeroporto de Guarulhos, em São Paulo, deve receber mais de 850 mil passageiros ao longo do feriado",
-      "imagem": null
-    },
-    {
-      "titulo": "Após diálogo com Brasil e EUA, Filipinas prorrogam embargo à carne suína",
-      "imagem": null
-    },
-    {
-      "titulo": "Bolsas da Europa evitam incertezas geopolíticas com apoio dos setores de energia e defensivos",
-      "imagem": null
-    },
-    {
-      "titulo": "Lula teme que escalada do conflito entre Cuba e EUA contamine a América Latina",
-      "imagem": null
-    },
-    {
-      "titulo": "A roupa da virada amarelou? Veja como recuperar o branco para o Réveillon",
-      "imagem": null
-    },
-    {
-      "titulo": "Feirão Dívida Zero do Inter termina em 31 de dezembro",
-      "imagem": null
-    },
-    {
-      "titulo": "River Plate lidera ranking mundial de média de público em 2026, e Flamengo aparece no top-10; veja lista",
-      "imagem": null
-    },
-    {
-      "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de &#8220;grande perigo&#8221; para onda de calor no Brasil",
-      "imagem": null
-    },
-    {
-      "titulo": "Racing Bulls se despede de brasileira após dois anos na F1 Academy",
-      "imagem": null
-    },
-    {
-      "titulo": "17% dos municípios brasileiros estão em alerta de calor às vésperas do Réveillon",
-      "imagem": null
-    },
-    {
-      "titulo": "Mais uma idosa morre após incêndio em casa de repouso na zona Leste da capital paulista",
-      "imagem": null
-    },
-    {
-      "titulo": "Enchente invade batalhão da PM na zona Norte de SP e atinge instalações",
       "imagem": null
     }
   ],
-  "atualizadoEm": "2026-12-28T21:38:04.388Z"
+  "atualizadoEm": "2026-12-29T04:00:32.919Z"
 }
