@@ -1,125 +1,125 @@
 {
   "noticias": [
     {
-      "titulo": "Imagens mostram o momento do bombardeio dos EUA a Cuba; governo prendeu opositores",
+      "titulo": "China registra recorde de 99 lançamentos espaciais em 2026",
+      "imagem": "https://s2-g1.glbimg.com/f6h9Jg-ZoY24SEB3rw8s1isAX8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/4/40hiIbSlGGiZfzGBMksg/2026-12-29t130811z-1-lynxmpembs0tz-rtroptp-4-space-exploration-china-shenzhou.jpg"
+    },
+    {
+      "titulo": "Retrospectiva 2026: a idosa estudada pela USP que completou 115 anos com festa em São Pedro",
+      "imagem": "https://s2-g1.glbimg.com/OSLt738s8BfSn2-VR-oapFw8NP0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/f/cXH59JQAmOYepZAFPPTA/capas-belly-2-.jpg"
+    },
+    {
+      "titulo": "Clube onde Cleitinho vai fazer show no réveillon tem ingressos a partir de R$ 90",
+      "imagem": "https://s2-g1.glbimg.com/zJZQawZ0sJUx_dySzoEgo4kpUcI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/W/1Z6qfnSJSqBqGIQam6MQ/whatsapp-image-2026-12-29-at-17.27.00.jpeg"
+    },
+    {
+      "titulo": "'Núcleo político' do CV, chacina e candidata ao governo investigada: relembre 10 casos policiais de grande repercussão no AM em 2026",
+      "imagem": "https://s2-g1.glbimg.com/XIHKwZeDMuufluiOdRXotovp_5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/5/NWEbCTRqWy58ivlAw2IA/design-sem-nome-62-.png"
+    },
+    {
+      "titulo": "Como André Janones se aproximou de Lula e ganhou espaço na política nacional",
+      "imagem": "https://s2-g1.glbimg.com/7KqJ0oxAA58mfZ1gZime_2AHGls=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/K/CUtpBQTtA3GYDsAxNr0A/2026-11-19t155612z-1488674762-rc22roaquea9-rtrmadp-3-brazil-politics.jpg"
+    },
+    {
+      "titulo": "Chuva e vento causam 9 de cada 10 mortes registradas em desastres na região de Ribeirão Preto e Franca, SP; relembre os piores",
+      "imagem": "https://s2-g1.glbimg.com/-pbC8mlJGRHG935mxP9RPeNn7Sw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/x/8oTUJoT5OyrI4fZ03t9w/whatsapp-image-2026-07-24-at-14.29.15.jpeg"
+    },
+    {
+      "titulo": "Cubanos que fogem da ilha descobrem sobre ataques dos EUA em viagem ao Brasil: 'assustados'",
+      "imagem": "https://s2-g1.glbimg.com/sz4UqrEPLY2gYdM7ZcRvYwnFtEE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/I/BsIAHgQsu6kqaEpZ2RGw/cubanosfogemdailha.jpg"
+    },
+    {
+      "titulo": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
+      "imagem": "https://s2-g1.glbimg.com/ent78iJvw-J0UJKXki10ygl2zMs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/d/cuANpBSEKabh1qcc4H3A/photo-collage.png.png"
+    },
+    {
+      "titulo": "Como um artista mineiro chegou ao Museu do Louvre e à Academia das Artes Francesas",
+      "imagem": "https://s2-g1.glbimg.com/rqr0a1yijVlvm8FC0ofok7Zoyek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/P/tUOu49RhiAyrja5FBlNg/img-1865.jpg.jpeg"
+    },
+    {
+      "titulo": "Raro 'buraco' se abre no gelo marinho da Antártica; veja imagem",
+      "imagem": "https://s2-g1.glbimg.com/8j5He0-dyp3Mps1hbI-EEQoL4DQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/q/8jeJYsQgaNjIPCp2ElPg/20261229-polynya-1-.webp"
+    },
+    {
+      "titulo": "Fumaça densa persiste em rodovia no AP após incêndio e leva Defesa Civil a ampliar monitoramento; VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/H3m1GRFAh4bihUgYvsd_YlrTOhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/B/mGwELwS8akpRY6WseZgQ/aleixo-g1-2-.jpg"
+    },
+    {
+      "titulo": "De médico a paciente, transplantado relata emoção ao ouvir helicóptero: 'Pode estar ali o órgão que vai salvar sua vida'",
+      "imagem": "https://s2-g1.glbimg.com/NcvkWOR5uqHABl7r2y9oo7epKbg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/T/8zxT9ySMGyprBABilRlA/foto5-valdir.png"
+    },
+    {
+      "titulo": "Emprego: confira as 33 vagas disponíveis em Petrolina e Salgueiro",
       "imagem": null
     },
     {
-      "titulo": "Quina 7198: duas apostas de MT acertam quatro números e ganham R$ 10,2 mil",
-      "imagem": "https://s2-g1.glbimg.com/cGlFVPuldhRSRXa09ZWwtWDXZHE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/P/P1a5CFQt6cPjEZoGbntQ/formato-g1-3-.jpg"
+      "titulo": "Seguidores de consultor que teve rede social invadida caíram em golpe de falso anúncio; Facebook foi condenado a indenizar usuário",
+      "imagem": "https://s2-g1.glbimg.com/kADfbgj8ovT43k3qB-yLPwk1bSo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/M/cXAU3yQOeVf47uaxLCRQ/design-sem-nome-4-.png"
     },
     {
-      "titulo": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ",
-      "imagem": "https://s2-g1.glbimg.com/Wx9XtPIcvfFoewEE6h69KUrcgPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/0/gSdDKjR4KReTHdocEBtw/goleiro.jpg"
+      "titulo": "Queda de avião em prédio, mulher resgatada de penhasco, homem 'seduzido' por IA: 10 fatos de 2026 que marcaram a Grande BH",
+      "imagem": null
     },
     {
-      "titulo": "Arlindo Júnior ganha álbum acústico inédito com gravações originais de 2017",
-      "imagem": "https://s2-g1.glbimg.com/3z_JtKnHldv4iuQmOoJFT9jDiPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/U/i/nk6j8cTDeZNnvk5Bp0jg/whatsapp-image-2019-12-30-at-07.34.22.jpeg"
+      "titulo": "Conheça o budião-azul, peixe que muda de sexo ao longo da vida e foi apreendido no ES",
+      "imagem": "https://s2-g1.glbimg.com/d0HA0TvCVeZodiuwCLEGJDLnUo8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/7/OHjn5ARTuGHMWd4RyV8A/thumb-fotos-2026-12-18t121854.836.jpg"
     },
     {
-      "titulo": "Manchas de óleo atingem mais de 50 praias do Nordeste; Natal recolhe sete toneladas de resíduos",
-      "imagem": "https://s2-g1.glbimg.com/yfSg_-e0m-LaUZNphdAdMwfjjw8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/h/EvuhnPS0AMunQWwBfGyw/oleo-praia-jn.jpg"
+      "titulo": "Corrida contra o tempo: menino de 7 anos recebe escolta da PRF para conseguir transplante de rim no RS; veja VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/uU66bB0rlO6ydc-u4FL5TYZ3_oY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/v/NmTuZ3REyxp6AcrpzAcA/colagem-1798591131960.jpg"
     },
     {
-      "titulo": "Lotáfacil 3866: nove apostas de MT acertam 14 números e ganham até R$ 3,4 mil",
-      "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png"
+      "titulo": "'Menina do café' que entrou na lista da Forbes tira folga da lavoura e passa Ano Novo na Bahia",
+      "imagem": "https://s2-g1.glbimg.com/0Aegk-sEu_q15KiXKTf0XE7lFPo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/6/Y1ZJ9IQWiSw39dahscLw/kassiane-menina-do-cafe-praia.jpg"
     },
     {
-      "titulo": "Resposta da Europa a ataque a Cuba põe em evidência transformação da relação com os EUA",
-      "imagem": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg"
+      "titulo": "Vereador que morreu com família em acidente no Paraná era servidor público e atuava como motorista antes de assumir mandato",
+      "imagem": "https://s2-g1.glbimg.com/-XLd2N4xArSLZD3qfHCoUfYagws=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/5/WngVktSoGOWoWGqrvwjQ/marcelino-maquinista.png"
     },
     {
-      "titulo": "Contas do Governo Federal fecham novembro com déficit de R$9 bilhões",
-      "imagem": "https://s2-g1.glbimg.com/Crwpg5VgBExaK5Pw5TYcchnCin4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/H/ikZO8aTEaSgGQx67a0Ng/rbs-noticias-limpo-rbsn-2210.sub.01-frame-3685.png"
+      "titulo": "Defesa de marinheiro preso diz que lancha envolvida em acidente com três mortos em Búzios estava regular; Vídeo mostra prisão",
+      "imagem": "https://s2-g1.glbimg.com/1BQzXwbnBUv3Q1dDCtdwMOVn33U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/8/An8rDXQ8GGkxpDin3alQ/momento-em-que-piloto-da-lancha-envolvida-em-acidente-com-tres-mortos-foi-detido-em-buzios-no-rj.png"
     },
     {
-      "titulo": "Justiça manda Light restabelecer energia em até 12 horas ou fornecer geradores no Rio",
-      "imagem": "https://s2-g1.glbimg.com/uPfgzjiFOaWZWHwp_jJdKJqg1ag=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/B/Frbx05ToKLq1D4miKFpA/img-4099.jpg.jpeg"
+      "titulo": "Por que tem posição certa para descer no toboágua?",
+      "imagem": "https://s2-g1.glbimg.com/97LIcNPInBy_pZKF1T7mH9nNClw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/y/vBR9RNSqyy2Gcd6N1JQw/cut-ezgif.com-optimize.gif"
     },
     {
-      "titulo": "Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná",
-      "imagem": "https://s2-g1.glbimg.com/ehUYP9xnxfYjVSHCLFAlZKyQjDU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/n/ZqZjlYSayTGo4899GMXw/destruicao.jpg"
+      "titulo": "Padrasto que morreu afogado ao salvar enteada levou família à cachoeira: ‘não tinha dinheiro para piscina’, diz mãe",
+      "imagem": "https://s2-g1.glbimg.com/h_YBklYKuAuYqdID4h1yplcp7pA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/H/PfDYnfRuC51yPOtIHnjQ/paulo-junior-vitima-de-afogamento-senador-firmino.jpg"
     },
     {
-      "titulo": "Resumão diário do JN: Conselho de Segurança da ONU se reúne para discutir ataque a Cuba; governos estaduais mostram despreparo para enfrentar clima extremo",
-      "imagem": "https://s2-g1.glbimg.com/TdgdJdEM3JRrBbaV1hw7IRhavzk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/K/veduPgSMS9lmE0MbwC1Q/resumao-jn-capa.png"
+      "titulo": "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
+      "imagem": "https://s2-g1.glbimg.com/XW8iFgvS0kuPpNGBtKQ_jM54snA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/o/CIweiMRtWxBrnmULqLAg/adobestock-325260311.jpeg"
     },
     {
-      "titulo": "Polícia encontra jogos de azar e apreende mais de R$ 11 mil em bar no PI; dono assina TCO",
-      "imagem": "https://s2-g1.glbimg.com/MAX1A4PDqyRW2XLKFQkEYL66fyA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/p/v1tF3URASp0mgXnDk9HA/design-sem-nome-10-.png"
+      "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+      "imagem": "https://s2-g1.glbimg.com/HOkOTuH-EvMsM07D1Se040TcCG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/z/h/mQcOlxRHKi94v2XFufCA/ap19001106402267.jpg"
     },
     {
-      "titulo": "Criança atropelada no Peru e transferida de helicóptero para o Acre aguarda procedimento especializado",
-      "imagem": "https://s2-g1.glbimg.com/Lt1_9plDdVusyb6zL4ll_1SMkvU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/p/BB5rcGR5u8jXPCBwnWOw/nao-apagar-montagem-estadual-12-.png"
+      "titulo": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+      "imagem": "https://s2-g1.glbimg.com/DIILVism1SSwTaUd3ZW9V52Hylw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/e/hiO7y9SXKi0oruhw3PBA/prazo-dasn-mei-2022-1170x780.jpg-p28303-cover-image-resized-1-.jpg"
     },
     {
-      "titulo": "Conselho de Segurança da ONU discute ataque americano a Cuba",
-      "imagem": "https://s2-g1.glbimg.com/C4SBX-7pBA32VwIsHrEf6TWLmTQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/Y/h27jy7T3iTulg9D3gXpQ/8b89c2f5-4f8b-42a3-8d40-e7986694577d.png"
+      "titulo": "'Como você enfrenta o homem com uma faca na mão?', diz vizinha de vítimas de triplo feminicídio em SP",
+      "imagem": "https://s2-g1.glbimg.com/jlvpxhqwmcpSQVTWGN45qEFeMME=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/l/QYmYF6QiSRORZL50ERgw/colagem-1798582113965.jpg"
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
-      "imagem": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png"
+      "titulo": "'Mais difícil que loteria': medula doada em SC viajou 10 mil km para salvar paciente na Escócia",
+      "imagem": "https://s2-g1.glbimg.com/X7Q-6BtAVuGnUhjFj5lDQZDrCY4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/8/CwEVeVRIyup2SEedCf8g/medula.jpeg"
     },
     {
-      "titulo": "Comerciante reconhece golpe da nota fiscal falsa e cinco suspeitos são presos em Teresina",
-      "imagem": "https://s2-g1.glbimg.com/kWTlh2yqTLx8oPJAGPH0i2ogFbI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/X/WdcFNaQzKShXSJUEp8VA/edicao-imagens-g1-2026-12-29t211118.684.jpg"
+      "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
+      "imagem": "https://s2-g1.glbimg.com/0f-MmLaJYKKqe37uTM_nKvmFkXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/E/mS8lV8Ri2trb1Y4rVAPA/reveillon5.jpg"
     },
     {
-      "titulo": "Calor pressiona sistemas de abastecimento de água pelo Brasil",
-      "imagem": "https://s2-g1.glbimg.com/cMVt95JMRCNjZV19xmoRN6aU_f4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/t/kbRjApR5uHIlBkPMaBEw/falta-agua-jn.jpg"
+      "titulo": "Moradores afetados pelas fortes chuvas no Noroeste do PR podem pedir saque-calamidade de até R$ 6,2 mil; veja como resgatar",
+      "imagem": "https://s2-g1.glbimg.com/jp_gWLEqVCdW36qCiihiVKMcAy8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/j/W7ie1BQtKTYQORCHzLPA/app-fgts.png"
     },
     {
-      "titulo": "Trabalhador demitido após agredir chefe com frango e o ameaçá-lo de morte tinha pedido indenização de R$ 81 mil",
-      "imagem": "https://s2-g1.glbimg.com/lHSFsJrCHXjD5BmErjlYhmFgu5w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/k/UTGETKQ3ywqdyiCfvL7w/co.jpg"
-    },
-    {
-      "titulo": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS",
-      "imagem": "https://s2-g1.glbimg.com/l3pRMPzqCM6n3rkRGqE56TxAm28=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/P/PzwWgeTzmwQGaEm5xOCg/clima-extremo.jpg"
-    },
-    {
-      "titulo": "Braide anuncia mais dois nomes da equipe de governo do Maranhão; veja quem são",
-      "imagem": "https://s2-g1.glbimg.com/4VRjNt1uG2n25nD7hscu6HaFq0Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/i/gin4KjQmafJzEBTqnoKQ/montagens-1920-x-1080-px-2-.png"
-    },
-    {
-      "titulo": "Píton-albina de 40 quilos resgatada em Garanhuns será entregue ao Parque Estadual Dois Irmãos",
-      "imagem": "https://s2-g1.glbimg.com/kPvoo1Td9t4hAeNnQSe7r4N3c1s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/S/qdhFMXTUqj977pJDxBHw/img-8135.jpg"
-    },
-    {
-      "titulo": "APAC emite alerta de baixa umidade do ar para Petrolina",
-      "imagem": "https://s2-g1.glbimg.com/GCnKf773vUR1VmmYweAy8WpMb6I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/q/n/k4O1H6QcKDwX5d1xeuiA/whatsapp-image-2022-10-02-at-10.22.43.jpeg"
-    },
-    {
-      "titulo": "Praia dos Ossos: conheça local de acidente com lanchas que deixou mortos em Búzios",
-      "imagem": "https://s2-g1.glbimg.com/Wx9XtPIcvfFoewEE6h69KUrcgPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/0/gSdDKjR4KReTHdocEBtw/goleiro.jpg"
-    },
-    {
-      "titulo": "Suspeito morre e policial penal fica ferido durante tentativa de assalto a farmácia em São Luís",
-      "imagem": "https://s2-g1.glbimg.com/FGxwbzhYeC4kcUGjSy3Q9EJcQ4E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/I/PsBirtQNGedW2ldce1bg/1229-3-.jpg"
-    },
-    {
-      "titulo": "Multas de trânsito em Araguaína podem ser parceladas no cartão de crédito; veja como",
-      "imagem": "https://s2-g1.glbimg.com/tE4qI9N8h7NvnfEEULldwQufA9w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/g/g/Vaqq8qTZ2wnfJp6WzYhg/radares-centro-norte-09-07-1-.jpeg"
-    },
-    {
-      "titulo": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-      "imagem": "https://s2-g1.glbimg.com/rbD6YWGRvjYM3OyBsNMArlSAc7g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/9/ZcmT8TSdOQT9A0EvevkQ/afp-20261215-e2lu47x-v1-midres-776603215.jpg"
-    },
-    {
-      "titulo": "Trânsito no Centro de Rio Branco tem alterações para o Réveillon; veja trechos afetados",
-      "imagem": "https://s2-g1.glbimg.com/GWgRsgd89jasb8_-ykIjO-MyA7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/1/zaiE9ZTKuoxV6Ef7yRVA/nao-apagar-montagem-estadual-1-.png"
-    },
-    {
-      "titulo": "Burro morre em cemitério durante enterro do antigo dono no interior do TO, diz irmão",
-      "imagem": "https://s2-g1.glbimg.com/hEd-slSVVxnIVx3dPXpDJUs_Tfg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/M/DBBZzATWaYw4FkY5Ugzw/foto-e-montagem-vertical-2026-12-29t202800.017.jpg"
-    },
-    {
-      "titulo": "Polícia prende suspeito de furtar cartões bancários de policiais dentro da Papuda, no DF",
-      "imagem": "https://s2-g1.glbimg.com/Gcst6b2Zr6vTttia0NxKxa9kB_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/L/8MrUxZS0KDTl6X7sNwhw/up-clb-furto-cartoes-policiais-5ed6-imagem-29122026-frame-0.jpeg"
-    },
-    {
-      "titulo": "Santos se manifesta após goleiro Diógenes desaparecer em acidente com lanchas em Búzios",
-      "imagem": "https://s2-g1.glbimg.com/hlr7XJ2iXqkZfZ_9cV9Jh1w4wh8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/S/CYFCHWRYef7KvLxLhrQg/goleiro-diogenes-2-.jpg"
+      "titulo": "VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
+      "imagem": "https://s2-g1.glbimg.com/FkeVfNDyMZbcD8dgUzTA4sXraRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/j/TyzLURQbSCx5eskzehaA/inusitados-2026-home-g1-1-.gif"
     }
   ],
-  "atualizadoEm": "2026-12-30T01:26:33.038Z"
+  "atualizadoEm": "2026-12-30T08:18:10.409Z"
 }
