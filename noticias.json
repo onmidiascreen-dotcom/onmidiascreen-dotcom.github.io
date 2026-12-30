@@ -1,125 +1,125 @@
 {
   "noticias": [
     {
-      "titulo": "Passarinho morre após ser encontrado coberto de óleo no litoral do RN",
-      "imagem": "https://s2-g1.glbimg.com/Z9wpqq9U6DgT-1qOQawgSs8CNPM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/k/t3898iTIAfAATDDi47gA/colagem-1798646520016.jpg"
+      "titulo": "Santo Antônio de Posse inicia racionamento de água por 12h",
+      "imagem": "https://s2-g1.glbimg.com/Wnw5Dy-pRLez-FbR_zJKfXOKiu4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/c/PFj44XQJeABgKGgz3Mcw/whatsapp-image-2026-06-02-at-14.30.36.jpeg"
+    },
+    {
+      "titulo": "Fogos de artifício no Réveillon: saiba o que é permitido e proibido em Sergipe",
+      "imagem": "https://s2-g1.glbimg.com/Gl-SgkBJUQY3uuy2l4cfbAKX5t4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/S/Y/jWLHzXSYu3txCtGbOZxA/baixoruido1.jpg"
+    },
+    {
+      "titulo": "Filhote órfão de tamanduá-mirim é resgatado após mãe ser morta por cães em chácara no interior de SP",
+      "imagem": "https://s2-g1.glbimg.com/v1u9zcb16xaaa3xThDHxhjqAC84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/C/tWsmTETXqGtmsjFyY1bw/novo-projeto-60-.png"
+    },
+    {
+      "titulo": "Quem é Washington Bandeira: vice-governador eleito que pode assumir o Governo do PI após saída de Fonteles para o MEC",
+      "imagem": "https://s2-g1.glbimg.com/DwbjlYxXDS39VDfNw8Bb0S9qvdo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/3/NmC4hgT7uPsDjETJWYvg/edicao-imagens-g1-6-.jpg"
+    },
+    {
+      "titulo": "Mais de 120 bairros no Grande Recife ficam sem água após mais um vazamento no Sistema Tapacurá",
+      "imagem": "https://s2-g1.glbimg.com/cMVt95JMRCNjZV19xmoRN6aU_f4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/t/kbRjApR5uHIlBkPMaBEw/falta-agua-jn.jpg"
+    },
+    {
+      "titulo": "Thayane Smith, do caso Betinho, é resgatada e levada para hospital após passar mal no Pico Paraná",
+      "imagem": "https://s2-g1.glbimg.com/pXOv2alx5AUxTCLJNmnfHT0zgDw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/7/tw2xs9RvKEvlqW67DCHw/fundo-vermelho-g1-3-.png"
+    },
+    {
+      "titulo": "Motociclista encontra idosa perdida embaixo de viaduto de BH e interrompe viagem para deixá-la em casa; VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/t26EKlpx2h6ejZmezwrvanWiYpI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/X/nyPDSvScG6ejnq43KEFw/idosa-resgate-1-.jpg"
+    },
+    {
+      "titulo": "Réveillon 2027 em Campina Grande: veja o que abre e fecha no feriadão",
+      "imagem": "https://s2-g1.glbimg.com/CdEtqauh4eBwdG2f3u0sywq6x2k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/d/V/dTWHnDTbq8NWE8hy674g/reveillon-campina-grande-2019-fogos.jpg"
+    },
+    {
+      "titulo": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
+      "imagem": "https://s2-g1.glbimg.com/EDSqpz7ATNfuI-8F-oor6guMjcY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/p/o/FRvnPeQWaCZsoMMepD2Q/20230404-152706.jpg"
+    },
+    {
+      "titulo": "Assista ao JAP2 desta quarta (30)",
+      "imagem": "https://s2-g1.glbimg.com/q_qqcagApTKSca8F7Zr2XPZIg8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/9/bLoImWQQAkv5CzBILCdg/whatsapp-image-2026-04-10-at-19.00.07.jpeg"
+    },
+    {
+      "titulo": "Homem morre após ser esfaqueado em ponto de ônibus em Franca, SP",
+      "imagem": null
+    },
+    {
+      "titulo": "Rafael Fonteles no MEC: como fica a sucessão no Governo do Piauí com a saída do governador?",
+      "imagem": "https://s2-g1.glbimg.com/n5A1AcoCjsj4CFnqiGYuI2-ALmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/H/VA9jRZTRS0lMJ6xdC6oQ/edicao-imagens-g1-2026-12-30t181946.348.jpg"
+    },
+    {
+      "titulo": "Governo anuncia que Bruno Moretti permanece ministro do Planejamento no próximo mandato",
+      "imagem": "https://s2-g1.glbimg.com/Zc4cDeSELs4ZRa_r8HtrymChFDE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/p/sqfJGLSsCRW9ttvZGmXg/55696056133-dc5a0bbcf3-k.jpg"
+    },
+    {
+      "titulo": "Quem é Moses Rodrigues, deputado cearense anunciado como novo ministro do turismo",
+      "imagem": "https://s2-g1.glbimg.com/uBJ8muCqYpAdtnk9i18H2_3iBjM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/b/Z6r1okQKCclAMDGNOAdw/img20261015124023886.jpg"
     },
     {
       "titulo": "Assista aos telejornais da TV Liberal",
       "imagem": null
     },
     {
-      "titulo": "Chuva forte e tempestades devem marcar a virada do ano em MS; veja previsão",
-      "imagem": "https://s2-g1.glbimg.com/WWaDDrIA6gL7rnXexewnzndCf-M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/8/95FgdiQcyXtEyz1OT4nA/design-sem-nome-35-.png"
+      "titulo": "Lula lamenta morte de goleiro Diógenes e familiares após acidente de lancha em Búzios: 'Triste e lamentável'",
+      "imagem": "https://s2-g1.glbimg.com/lbVdZl_KjkI8OUlCvVfNUdz6nWk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/F/66atIdQBOPv7thK3YgzQ/diogenes-lula.jpg"
     },
     {
-      "titulo": "Corpo de acreana morta a facadas no Natal em SC é velado e sepultado em Rio Branco",
-      "imagem": "https://s2-g1.glbimg.com/Ksnsuy98Ia3clY1MryNa4THDlks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/m/Pol8mVSGm06tWAkAmXHw/whatsapp-image-2026-12-30-at-11.13.47.jpeg"
+      "titulo": "Quem é Domingos Neto, deputado cearense anunciado como novo ministro da agricultura e pecuária",
+      "imagem": "https://s2-g1.glbimg.com/XpSUg4Tq4dalgt1MBt6Nny3_xNw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/0/4/wIAPj1RYC5tQRz3dWmhw/domingos-neto.jpg"
     },
     {
-      "titulo": "Tarifa de ônibus em Contagem sobe para R$ 7,25 a partir de 1º de janeiro",
-      "imagem": "https://s2-g1.glbimg.com/MEAYPYg0JZNhS7WHiLIvGIH0EBg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/C/edfF5YQs6R82kMZi72BA/onibus-contagem.jpg"
+      "titulo": "Três homens são presos suspeitos de roubo a propriedade rural em Nova Resende, MG",
+      "imagem": "https://s2-g1.glbimg.com/OgMxBXn3NbQqwLh_mo_3niEBzww=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/0/iE2g9HQn2B7ZQX3ScNcA/policia3.png"
     },
     {
-      "titulo": "Artistas lamentam a morte de Pedro Osmar, na PB: 'mestre'; 'tesouro para história da música'",
-      "imagem": "https://s2-g1.glbimg.com/yi93oNKgBwL_ECObuXbxA7gBIGE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/w/l/O0slDvTMApIvtcrcCH1Q/fb-img-1645785489294.jpg"
+      "titulo": "Assista ao Boa Noite Espírito Santo",
+      "imagem": "https://s2-g1.glbimg.com/t6wDTJhkEZH4oGMdnsLLCTXWPgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/J/E/FWHo3WQAWAXmBOAgYPgA/boa-noite-es.png"
     },
     {
-      "titulo": "Assista ao Gazeta Meio Dia - edição regional",
-      "imagem": "https://s2-g1.glbimg.com/8CpQ4TsHbu6uACKLyR_f_YUppqE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/8/1CAMCYT0S4Dlzd6UrYnQ/gazeta-meio-dia.png"
+      "titulo": "Paraíba prorroga vacinação contra HPV para adolescentes de 15 a 19 anos até julho de 2027; veja mudanças",
+      "imagem": "https://s2-g1.glbimg.com/j8HI5tk-L-fxMmpBY1ak0jbr8e0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/1/Mp4rX0SrCzBm68s54tZQ/vacina.jpeg"
     },
     {
-      "titulo": "Onda de calor: Inmet prorroga alerta vermelho para 100 cidades do Leste de Minas; veja a lista",
-      "imagem": "https://s2-g1.glbimg.com/1G9nPHTifVsmXJ72_pdDHsREka8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/D/aFsbleRHeXnNwCcLWPcg/carol-2026-12-30t130810.912.png"
+      "titulo": "TCE-AM suspende contratações milionárias sem licitações da Secretaria de Educação por possíveis irregularidades em serviços",
+      "imagem": "https://s2-g1.glbimg.com/kWhbBiAud-kz0gTWKwKVWjyKd8s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/x/2jCXeATVOLisJQ5GQ6LQ/seduc-1.jpeg"
     },
     {
-      "titulo": "Zuenir Ventura, Palhinha e Dona Zuzu: veja personalidades da Zona da Mata que morreram em 2026",
-      "imagem": "https://s2-g1.glbimg.com/VBDswnOON2bhU9mutNn6KgO8qIk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/p/hiM1iLTBaNAaxsjReK9g/colagem-tripla-de-retratos-em-preto-e-branco.png"
+      "titulo": "Igreja que teve torre destruída em Cuiabá não passa por reforma estrutural desde o século XIX, diz secretaria",
+      "imagem": "https://s2-g1.glbimg.com/B5TBaR1niubHw6NjjObW0yG6sgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/9/0AdiJ4RYGVidfdTFQGBw/enem-5-.png"
     },
     {
-      "titulo": "Assista ao Gazeta Meio Dia",
-      "imagem": "https://s2-g1.glbimg.com/8CpQ4TsHbu6uACKLyR_f_YUppqE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/8/1CAMCYT0S4Dlzd6UrYnQ/gazeta-meio-dia.png"
+      "titulo": "Asa-delta bate em árvore na Praia de São Conrado; VÍDEO",
+      "imagem": "https://s2-g1.glbimg.com/sjppcMlYndrQnVksWDYWH6SZfHU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/v/RIx7ZIQB6eFT3jp5T3rw/imagem-cortada-2026-12-30t185443.695.jpg"
     },
     {
-      "titulo": "Empresário de Diógenes se despede de goleiro com poema; veja na íntegra",
-      "imagem": "https://s2-g1.glbimg.com/BQ3iinohXpatbo8z1OkgxQkNbCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/b/4JZp49R82drZiwB4Yvew/diogenes-2-.jpg"
-    },
-    {
-      "titulo": "Feriado de 1º de janeiro: veja o que abre e o que fecha em Juazeiro do Norte",
-      "imagem": "https://s2-g1.glbimg.com/ia5EswcCMucIqztnGOx8owQrKAQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/V/a/LBqxyqRKAMQAvQcPA1jg/sebrae-ceara-rota-cariri.jpg"
-    },
-    {
-      "titulo": "Assista ao EPTV1",
-      "imagem": "https://s2-g1.glbimg.com/k7wZiPzBi-9kR_ZPsmxuNhVg_vY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/R/Y/fCi2VOQW6Q3ijDF0KB2w/still0418-00003.jpg"
-    },
-    {
-      "titulo": "Filho é preso suspeito de matar a própria mãe a facadas no interior do Maranhão",
-      "imagem": "https://s2-g1.glbimg.com/jTEC7e609xprHHOXRzWKuTv9bW4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/A/AllkZzRE2LYiBBC8frCg/montagens-1920-x-1080-px-.png"
-    },
-    {
-      "titulo": "ASSISTA AO RJ1 com a cobertura da morte do goleiro Diógenes",
+      "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 16 futuros ministros; veja lista",
       "imagem": null
     },
     {
-      "titulo": "Polícia faz perícia na embarcação que levava a família do goleiro Diógenes e investiga denúncia de falta de coletes",
-      "imagem": "https://s2-g1.glbimg.com/lLC5tqvpcBDolTz3y0nnJGL4gqg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/1X1fuHRCAXVRwWP3aAWg/colagem-1798589533015.jpg"
+      "titulo": "Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é",
+      "imagem": "https://s2-g1.glbimg.com/HYxHEaqes3AS4W-MxOBvS7bvV8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/M/ZhEAlDTjm9NmMAiFhWPA/55106353239-2910406c64-k.jpg"
     },
     {
-      "titulo": "Bebê de 1 anos e 7 meses morre após cair em tanque de pesqueiro em Buri",
-      "imagem": "https://s2-g1.glbimg.com/qADY6ygxthi0TyzLdW7iJZgFipo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/L/JT0lUhQoSC7xUnwu0q3A/delegaciabrui.jpg"
+      "titulo": "Siga o EPTV 2 Ribeirão e Franca",
+      "imagem": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg"
     },
     {
-      "titulo": "Passaportes do MetrôRio para o réveillon em Copacabana estão esgotados",
-      "imagem": "https://s2-g1.glbimg.com/FZdc_piuoO9h2OsWRZaAlWa8D-c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/O/5T2W2xTYSoTkkGBWpbdA/metro-do-rio.jpeg"
+      "titulo": "Lula anuncia deputado Paulo Pimenta como futuro ministro da Previdência Social",
+      "imagem": "https://s2-g1.glbimg.com/7bovtKA94PVa85dOBGKrHDbo0ro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/T/d/sxdAYJSP6wZOaXhnIK4w/tn220240510049.jpg"
     },
     {
-      "titulo": "Entregador xinga porteira e golpeia vidro de guarita com chave de roda em condomínio de Franca, SP; VÍDEO",
-      "imagem": "https://s2-g1.glbimg.com/599f1c8KneqNNUcfLSsnGdNIgdI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/p/onFOxfTY2chkmjiZLMCg/colagem-1798646232822.jpg"
+      "titulo": "Réveillon 2027 em João Pessoa: veja o que abre e fecha no feriadão",
+      "imagem": "https://s2-g1.glbimg.com/7Y6PdVLirNzT7bdSKdGkvMbWj2E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/h/3/t0mHBaTNGMjjvE4V4X9Q/whatsapp-image-2020-01-01-at-00.39.49.jpeg"
     },
     {
-      "titulo": "Santos FC põe clube à disposição para despedida de Diógenes, mãe e filho",
-      "imagem": "https://s2-g1.glbimg.com/DdV1EjEp3--AxolLyvl5I1Diayk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/q/pyBoEJSiSs8Kr1CRi4Eg/goleiro-diogenes.jpg"
+      "titulo": "Homem é esfaqueado no pescoço após tentar intervir em discussão familiar em Salto",
+      "imagem": "https://s2-g1.glbimg.com/LzRb6aIhoeq2VGAqUe-Sb6YY2Ps=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/1/k/6yCSAPTiymBQSmD8ADBg/design-sem-nome-2025-10-30t131052.631.png"
     },
     {
-      "titulo": "Assista aos telejornais da TV Bahia",
-      "imagem": null
-    },
-    {
-      "titulo": "Assista aos telejornais da TV Subaé",
-      "imagem": null
-    },
-    {
-      "titulo": "Condenado por tentativa de feminicídio após mulher pular de prédio é preso seis meses depois, em BH",
-      "imagem": "https://s2-g1.glbimg.com/LAhjDnjMo10bSPIp_IYHB7tPXxM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/i/W6vlZxQcClmKB6Rn70YQ/violencia.png"
-    },
-    {
-      "titulo": "MPAM aciona Justiça para barrar pagamento antecipado de R$ 1,05 milhão por shows de réveillon em Coari",
-      "imagem": "https://s2-g1.glbimg.com/tpxgxfvex-GJnjwoPFEQ1AvTLAs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/b/ntaayiRwKYasyTSACTBw/g1-calcinha-preta-raca-negra-coari.jpg"
-    },
-    {
-      "titulo": "Motorista morre carbonizado após caminhão tombar e pegar fogo em Rubiácea",
-      "imagem": "https://s2-g1.glbimg.com/lN7h2D5iksyZrqnuFo4pLqSb-J8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/l/AqQGs1RKqWEQjTgPb0RA/foto-g1-2026-12-30t115417.897.png"
-    },
-    {
-      "titulo": "Grávida que aguarda resgate no Pico Paraná é mulher que abandonou Betinho quando ele desapareceu na mesma montanha há um ano",
-      "imagem": "https://s2-g1.glbimg.com/RtXntsjXfNtry1T-6rdq2Gmart8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/n/Iu9H88TBmqpGfjOaTHaw/snapshot-2142.jpg"
-    },
-    {
-      "titulo": "Bombeiros resgatam cachorro preso em tronco de árvore em quintal de Manaus; VÍDEO",
-      "imagem": "https://s2-g1.glbimg.com/9cFC533oV3ZUNFZ1YXpminijRDI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/4/AC61YeSDuzVwLsjMOEQQ/animal2.jpg"
-    },
-    {
-      "titulo": "Enredo e Samba: Grande Rio conta história de ex-escravizados que retornaram à África",
-      "imagem": "https://s2-g1.glbimg.com/ffUcg5UWUc77STx5gisMgHWk2UI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/4/t8okPOQdOEMSNEglmKCA/enredo-e-samba-grande-rio-g1-frame-6859.jpeg"
-    },
-    {
-      "titulo": "Praias com guarda-vidas e atenção ao mar: bombeiros orientam como se proteger de afogamentos após mortes no Litoral de SP",
-      "imagem": "https://s2-g1.glbimg.com/2XP2OafMBtV2416RZJMjCMuoAAo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/i/XbwaVSTYeyb1wlNeZkPw/foto-g1.jpg"
-    },
-    {
-      "titulo": "Trump decide enviar representante para posse de Lula",
-      "imagem": "https://s2-g1.glbimg.com/agYP1Z5cLSJW1SSJ839vw5CssuE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/f/I9FGA2S2APYCH0DJYAuA/whatsapp-image-2026-08-17-at-21.40.07.jpeg"
+      "titulo": "Rodoviária e Aeroporto de Presidente Prudente projetam alta movimentação para o Ano Novo; veja destinos mais procurados",
+      "imagem": "https://s2-g1.glbimg.com/A_Cv710__MyN2VSUyRua8ItT_9o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/X/xy8hIqRYKMk5U4lrTjnA/arte-para-texto-g1-48-.png"
     }
   ],
-  "atualizadoEm": "2026-12-30T16:22:42.571Z"
+  "atualizadoEm": "2026-12-30T22:17:25.040Z"
 }
