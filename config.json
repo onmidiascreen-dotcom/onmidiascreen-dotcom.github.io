@@ -119,6 +119,28 @@
         "casa"
       ],
       "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1798063570/thkm27gan82sjfends5o.mp4"
+    },
+    {
+      "tipo": "video",
+      "tag": "",
+      "titulo": "Novo anúncio",
+      "texto": "",
+      "rodape": "",
+      "cor": "azul",
+      "predios": []
+    },
+    {
+      "tipo": "video",
+      "tag": "",
+      "titulo": "Novo anúncio",
+      "texto": "",
+      "rodape": "",
+      "cor": "azul",
+      "predios": [
+        "infinity",
+        "casa"
+      ],
+      "url": "https://res.cloudinary.com/tblvjjkt/video/upload/v1798737283/mw8d9smf49ys2e4jycfc.mp4"
     }
   ]
 }
