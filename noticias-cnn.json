@@ -1,125 +1,49 @@
 {
   "noticias": [
     {
-      "titulo": "CNN e Itatiaia transmitem Troyes x Rennes pela Ligue 1; saiba mais",
+      "titulo": "Lula mira apoio da maioria na Câmara e no Senado ao distribuir ministérios entre partidos",
       "imagem": null
     },
     {
-      "titulo": "Caso Eloá: condenado pelo sequestro e assassinato da jovem, Lindemberg é recapturado pela PM em SP",
+      "titulo": "Cientista acha fósseis de fungos em poços perfurados pela Petrobras na Foz do Amazonas; descoberta pode ajudar a entender passado da região",
       "imagem": null
     },
     {
-      "titulo": "Quem era médica que morreu após desabamento durante festa de Réveillon em Salvador",
+      "titulo": "Bronzeamento artificial: por que as câmaras são proibidas no Brasil?",
       "imagem": null
     },
     {
-      "titulo": "Técnico da Premier League revela sumiço de atacante: &#8220;Não o vejo desde 19 de dezembro&#8221;",
+      "titulo": "Pela primeira vez, Brasil terá posse presidencial em 5 de janeiro; veja roteiro completo",
       "imagem": null
     },
     {
-      "titulo": "Acidente com fogos de artifício deixa ao menos 16 feridos durante Réveillon em Toledo (PR)",
+      "titulo": "Emirates suspende check-in para voos partindo de Dubai",
       "imagem": null
     },
     {
-      "titulo": "Justiça mantém prisão de piloto de lancha após acidente que matou goleiro Diógenes e outras três pessoas em Búzios (RJ)",
+      "titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
       "imagem": null
     },
     {
-      "titulo": "Bicicletas elétricas viram alvo de proibição e geram polêmica no ES",
+      "titulo": "Arábia Saudita, Emirados Árabes Unidos e Kuwait respondem a ataques aéreos",
       "imagem": null
     },
     {
-      "titulo": "Palmeiras anuncia retorno do meio-campista Raphael Veiga, ídolo do clube",
+      "titulo": "Mortes por afogamento sobem 42% no litoral de SP em 2026",
       "imagem": null
     },
     {
-      "titulo": "Alckmin será fundamental para segurança no ES, diz novo governador do estado",
+      "titulo": "Tragédia em Búzios: em depoimento, piloto tentou culpar vítimas e disse que lancha tombou por mãe e babá terem levantado",
       "imagem": null
     },
     {
-      "titulo": "Adson é reprovado em exames médicos e negociação entre São Paulo e Vasco é cancelada",
+      "titulo": "Corpo de Bombeiros segue com as buscas por três desaparecidos após naufrágio em Cabo Frio (RJ)",
       "imagem": null
     },
     {
-      "titulo": "Celina Leão nomeia secretários do governo do Distrito Federal; veja nomes",
-      "imagem": null
-    },
-    {
-      "titulo": "Goleiro Diógenes é enterrado ao lado da mãe e do filho em Santos, litoral paulista, após tragédia com lancha",
-      "imagem": null
-    },
-    {
-      "titulo": "LDO de 2027 é sancionada com vetos a seguro rural, Funcafé e Embrapa",
-      "imagem": null
-    },
-    {
-      "titulo": "Lula sanciona LDO de 2027 e veta regras que ampliavam despesas no Judiciário e Legislativo",
-      "imagem": null
-    },
-    {
-      "titulo": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)",
-      "imagem": null
-    },
-    {
-      "titulo": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
-      "imagem": null
-    },
-    {
-      "titulo": "Jovens de 18 a 24 anos são mais vítimas de golpes com IA do que idosos, diz pesquisa",
-      "imagem": null
-    },
-    {
-      "titulo": "Trabalhador é internado após sofrer queda durante montagem de estrutura para a posse de Lula",
-      "imagem": null
-    },
-    {
-      "titulo": "São Paulo oficializa Cícero Souza, ex-Palmeiras e CBF, como novo executivo de futebol",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;Sentença de morte&#8221;: marinheiro alertou que continuar passeio em Búzios poderia causar mortes, diz tio de goleiro do Santos",
-      "imagem": null
-    },
-    {
-      "titulo": "São Paulo anuncia contratação do técnico Rafael Guanaes, ex-Mirassol",
-      "imagem": null
-    },
-    {
-      "titulo": "&#8220;Cadê meu filho?&#8221;: testemunhas relatam desespero de goleiro do Santos lançado no mar em tragédia que terminou com 4 mortos no RJ",
-      "imagem": null
-    },
-    {
-      "titulo": "Light desliga energia em trechos de Copacabana em meio a apagão que já dura mais de cinco dias",
-      "imagem": null
-    },
-    {
-      "titulo": "Após 12 anos, governo aprova avaliação ambiental que abre caminho para leilão de 29 blocos de petróleo e gás no Nordeste",
-      "imagem": null
-    },
-    {
-      "titulo": "Esposa de Arthur Sales se pronuncia após morte do jogador: &#8220;Amor da minha vida me deixou&#8221;",
-      "imagem": null
-    },
-    {
-      "titulo": "Piloto recolheu âncora e abandonou vítimas no mar, diz irmão de goleiro do Santos em depoimento",
-      "imagem": null
-    },
-    {
-      "titulo": "Autoridade Nuclear precisa de R$ 75 milhões para 2027, mas só tem pouco mais da metade; MME não garante recomposição",
-      "imagem": null
-    },
-    {
-      "titulo": "Entenda quais serão os desafios de Lula no quarto mandato",
-      "imagem": null
-    },
-    {
-      "titulo": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
-      "imagem": null
-    },
-    {
-      "titulo": "Vasco, clube que revelou Arthur Sales, lamenta morte do jogador aos 24 anos",
+      "titulo": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
       "imagem": null
     }
   ],
-  "atualizadoEm": "2027-01-02T01:02:50.872Z"
+  "atualizadoEm": "2027-01-02T07:43:20.236Z"
 }
